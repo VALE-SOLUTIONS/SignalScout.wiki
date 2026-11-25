@@ -11,7 +11,7 @@
 - **Auto rescan** is on by default and saved across restarts. A fresh sweep starts after five seconds without qualifying video sync on a held analog channel. Turn it off to hold the frequency while a source recovers.
 - The red LED pulses from 1 to 30 Hz during an analog hold with recent sync. The rate follows relative spectral strength. **Test LED** plays 1, 5 and 30 Hz for one second each.
 
-The **1.18.0 bench build** adds **Start page**. Tap the setting to cycle through the available pages. The visible selection is saved for the next boot. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page#4-choose-the-startup-page)
+In the **1.18.1 bench build**, **Start page** cycles through the available screens and saves the visible selection for the next boot. **Main Menu** opens the scanning menu and **Video Scan** opens the dedicated video scanner. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page#4-choose-the-startup-page)
 
 ## Load your own wallpaper
 
