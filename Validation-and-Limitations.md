@@ -1,0 +1,21 @@
+## What was checked for v1.17.0
+
+- The standard release application was written to the RockBase CYD and verified against the flashed bytes. During the post-flash analog bench check, all 118 source rows were filled with zero reported capture errors.
+- Fullscreen entry and exit were exercised on the CYD. Host tests checked the overlay, touch navigation and both orientations.
+- A live analog entry survived restart. The board saved it to the microSD card as a numbered CSV and cleared the active log after the successful export.
+- The public source rebuilt successfully. The partition table matched byte for byte. The application and bootloader matched apart from build metadata.
+- The offline HTML loaded in Chrome with networking disabled. Simulated serial tests exercised chip and flash-size checks, backup verification, write verification and failure recovery. Native USB bootloader entry was also exercised with the CYD.
+
+## Interpret bench results
+
+| Mode | Evidence and limits |
+| --- | --- |
+| Analog FPV | Live bench reception and host PAL/NTSC tests cover sync and picture placement. The preview assembles rows from finite captures. Image stability and scan time depend on the source, reception and nearby signals. |
+| Digital video | Host tests cover synthetic DJI O4 and Avatar timing and general wideband activity. Family labels remain experimental. |
+| Control link | A RadioMaster T8L produced a likely ELRS alert. The DJI-like timing detector still needs a live linked-controller validation. |
+| Remote ID | Bluetooth reception and returning to analog video were checked on the CYD. Host tests cover Wi-Fi Beacon, Wi-Fi NAN and Bluetooth formats. Live discovery depends on the broadcast and listening window. |
+| Composite Bench | Preview, sample generation and timing were tested. External monitor lock and actual voltage levels still need a physical check. |
+
+The UI screenshots use simulated signals to show layout. Spectrum and signal readouts are mode-specific relative measurements. Bench results apply to the tested setup.
+
+[Full hardware and regression validation record](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.17.0/docs/validation.md)

@@ -1,0 +1,24 @@
+[FPV Scout Wiki](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki)
+
+**Setup**
+
+- [Getting Started](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Getting-Started)
+- [Installation and Recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery)
+- [Troubleshooting](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Troubleshooting)
+
+**Scanners and Signal Log**
+
+- [Video Link Scanner](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Video-Link-Scanner)
+- [Channels and Manual Tuning](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Channels-and-Manual-Tuning)
+- [Spectrum and Waterfall](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Spectrum-and-Waterfall)
+- [Control Link Scanner](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Control-Link-Scanner)
+- [RemoteID Check](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/RemoteID-Check)
+- [Signal Log and CSV](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Signal-Log-and-CSV)
+
+**Settings and development**
+
+- [Settings and Wallpapers](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Settings-and-Wallpapers)
+- [Composite Bench](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Composite-Bench)
+- [Build from Source](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Build-from-Source)
+- [Validation and Limitations](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Validation-and-Limitations)
+- [Credits and License](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Credits-and-License)

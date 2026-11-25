@@ -1,0 +1,28 @@
+## What you need
+
+- A **RockBase NM-CYD-C5** with an ESP32-C5, **16 MB flash** and **8 MB PSRAM**. Match the model printed on the board before flashing. The installer checks the chip and flash size over USB.
+- A data-capable USB-C cable connected to the **native ESP32 USB-C port**.
+- Desktop Chrome or Edge for the offline browser installer.
+- An optional FAT32 or exFAT microSD card for wallpapers and Signal Log exports.
+- An optional powered analog FPV source on a known channel for checking reception on the bench.
+
+Get the latest offline HTML, open it from disk and choose **Connect board**. Save the verified backup if you may want to restore the factory image. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery)
+
+## First boot
+
+1. After the installer verifies the write, press **RESET** with **BOOT** released.
+2. If you see calibration crosses, tap and briefly hold the center of each one. Release before the next target.
+3. The board opens **Video Link Scanner** in Auto. The channel indicator changes as the scan progresses.
+4. Tap **Back** to open the main menu. Enter **Settings** to pick an orientation or set up wallpaper.
+
+| Screen | What it does |
+| --- | --- |
+| Video Link Scanner | Sweeps analog presets, opens an analog picture on confirmed sync, and reports likely digital RF activity. |
+| Control Link Scanner | Shows a 2.4 GHz waterfall and experimental control link alerts. |
+| Spectrum | Shows spectrum traces and waterfalls for 2.4 and 5.8 GHz. |
+| RemoteID Check | Lists recent broadcasts heard over Wi-Fi or Bluetooth LE. |
+| Signal Log | Shows saved detections and exports them to microSD. |
+| Composite Bench | Previews grayscale patterns and provides an optional wired composite test signal. |
+| Settings | Controls orientation, touch calibration, wallpaper, the LED test and auto rescan. |
+
+For a first analog check, select **Manual**, open **Channel**, and tune to the preset or frequency of your own test source. Give the preview time to fill after sync is confirmed. [Video Link Scanner](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Video-Link-Scanner)

@@ -1,0 +1,32 @@
+## Install from the browser
+
+1. Confirm the board label says **RockBase NM-CYD-C5**. This release expects 16 MB flash and 8 MB PSRAM.
+2. Download **FPV-Scout-Offline-Flasher.html** from Releases. Open the saved file in desktop Chrome or Edge. The firmware and flashing tools are bundled in the file. [Download installer](https://github.com/VALE-SOLUTIONS/FPV-Scout/releases/latest/download/FPV-Scout-Offline-Flasher.html)
+3. Close serial monitors and other flashers. Connect the native ESP32 USB-C port with a data cable.
+4. Click **Connect board** and select the native USB serial device. The page attempts to enter the bootloader and checks the ESP32-C5, flash size and security state.
+5. Choose **Save 16 MB backup** to keep a verified copy of the current flash. Store it privately. The backup can contain settings and other private data. The microSD card and eFuses are outside the flash backup.
+6. Choose **Install FPV Scout**. Leave the board connected through write and verification.
+7. Press **RESET** after the page reports success. Complete touch calibration if prompted. The board opens Video Link Scanner in Auto.
+
+## Enter download mode manually
+
+1. Hold **BOOT**.
+2. Press and release **RESET**, keep **BOOT** held for about two seconds, then release it.
+3. A blank LCD is expected while the chip is in download mode. Expand **Manual connection** in the installer and choose **Connect in download mode**.
+4. If the native port still fails to appear, disconnect all power, reconnect the native USB cable and repeat the sequence.
+
+## Flash layout and updates
+
+| Image | Address |
+| --- | --- |
+| Bootloader | `0x2000` |
+| Partition table | `0x8000` |
+| FPV Scout factory application | `0x20000` |
+
+Write all three images when installing on stock firmware or migrating from the old dual-app partition map. An app-only update is appropriate for a board with the verified standalone Scout layout. The standard installer writes the sectors for the three images. Avoid a whole-flash erase if you need to preserve NVS settings and calibration. [Images, flash settings and SHA-256 checksums](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.17.0/firmware/README.md)
+
+## Restore a board backup
+
+Use the full backup from **that same board**. Restoring it replaces the contents of flash with the saved image, including the settings stored at backup time. Enter manual download mode first, then follow the command-line guide with the current port and backup filename. Check the write verification before restarting. The microSD contents are managed separately. [Command-line installation and recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.17.0/docs/scanner.md#installation-and-recovery)
+
+If a serial port disappears immediately after a reset, reconnect and check the display. Confirm the verification result for each image before declaring the install successful. [Troubleshooting](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Troubleshooting)

@@ -1,0 +1,23 @@
+## Orientation and touch
+
+- **Orientation** switches between portrait (240 × 320) and landscape (320 × 240). The selection persists across restarts.
+- **Calibrate touch** recalibrates the current orientation. Scout stores a separate calibration for each one.
+- When prompted, briefly hold the center of each calibration cross, then release. Hold **BOOT** while powering on normally to request calibration. The manual download-mode sequence uses **BOOT** with **RESET**. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery)
+
+![Settings screen](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.17.0/docs/img/scout-settings.png)
+
+## Scanner behavior and LED
+
+- **Auto rescan** is on by default and saved across restarts. A fresh sweep starts after five seconds without qualifying video sync on a held analog channel. Turn it off to hold the frequency while a source recovers.
+- The red LED pulses from 1 to 30 Hz during an analog hold with recent sync. The rate follows relative spectral strength. **Test LED** plays 1, 5 and 30 Hz for one second each.
+
+## Load your own wallpaper
+
+1. Format or use an existing **FAT32** or **exFAT** microSD card. Copy any files you want to keep before formatting.
+2. Create a folder named `wallpapers` at the card root. Add PNG images or GIFs, each up to **2 MiB** and **640 × 640** pixels.
+3. Insert the card and open Settings. Tap **Next image** to cycle in alphabetical order. The chosen filename and load result appear in Settings.
+4. Choose **MAIN** for the main menu, **ALL** for the supported wallpaper backgrounds, or **OFF** to hide it. Scout saves the mode and file selection.
+
+The root files `wallpaper.png` and `wallpaper.gif` are fallback choices when there are no eligible images in the folder. PNG takes priority there. The wallpaper uses a centered crop. Use 240 × 320 artwork for portrait or 320 × 240 for landscape to fit that orientation. Animated GIFs loop.
+
+For an SD mount error, reseat the card and check the filesystem. If the card mounts but an image fails, try a small PNG in `/wallpapers` and select it again. Over the USB console, `WALLPAPER?` reports status and `WALLPAPER RELOAD` retries loading from the main menu or Settings. [Troubleshooting](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Troubleshooting)
