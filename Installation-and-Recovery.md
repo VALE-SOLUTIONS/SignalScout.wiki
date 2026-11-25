@@ -23,10 +23,10 @@
 | Partition table | `0x8000` |
 | FPV Scout factory application | `0x20000` |
 
-Write all three images when installing on stock firmware or migrating from the old dual-app partition map. An app-only update is appropriate for a board with the verified standalone Scout layout. The standard installer writes the sectors for the three images. Avoid a whole-flash erase if you need to preserve NVS settings and calibration. [Images, flash settings and SHA-256 checksums](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.17.0/firmware/README.md)
+Write all three images when installing on stock firmware or migrating from the old dual-app partition map. An app-only update is appropriate for a board with the verified standalone Scout layout. The standard installer writes the sectors for the three images. Avoid a whole-flash erase if you need to preserve NVS settings and calibration. [Images, flash settings and SHA-256 checksums](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.19.0/firmware/README.md)
 
 ## Restore a board backup
 
-Use the full backup from **that same board**. Restoring it replaces the contents of flash with the saved image, including the settings stored at backup time. Enter manual download mode first, then follow the command-line guide with the current port and backup filename. Check the write verification before restarting. The microSD contents are managed separately. [Command-line installation and recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.17.0/docs/scanner.md#installation-and-recovery)
+Use the full backup from **that same board**. Restoring it replaces the contents of flash with the saved image, including the settings stored at backup time. Enter manual download mode first, then follow the command-line guide with the current port and backup filename. Check the write verification before restarting. The microSD contents are managed separately. [Command-line installation and recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.19.0/docs/scanner.md#installation-and-recovery)
 
 If a serial port disappears immediately after a reset, reconnect and check the display. Confirm the verification result for each image before declaring the install successful. [Troubleshooting](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Troubleshooting)

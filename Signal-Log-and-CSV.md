@@ -4,7 +4,7 @@ Tap **Back**, then **Signal Log** in the upper-right corner of the main menu. En
 
 Tap an entry to see the signal type, frequency and band where available, last measured strength, and first-seen, last-seen and most recent observed loss times. Remote ID entries are grouped by transport. Times are recorded as a boot number and seconds since that boot, so use both columns when comparing sightings across restarts.
 
-![Signal Log](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.17.0/docs/img/scout-signal-log.png)
+![Signal Log](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.19.0/docs/img/scout-signal-log.png)
 
 The active log survives restarts and holds 32 entries. When it fills, existing entries can still update. Save or clear the log to make room for new entries. New entries and observed losses are saved promptly. Repeat sightings are checkpointed periodically and when opening the log. An abrupt power loss can leave an older last-seen time.
 

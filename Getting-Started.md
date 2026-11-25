@@ -12,10 +12,8 @@ Get the latest offline HTML, open it from disk and choose **Connect board**. Sav
 
 1. After the installer verifies the write, press **RESET** with **BOOT** released.
 2. If you see calibration crosses, tap and briefly hold the center of each one. Release before the next target.
-3. The board opens **Video Link Scanner** in Auto. The channel indicator changes as the scan progresses.
-4. Tap **Back** to open the main menu. Enter **Settings** to pick an orientation or set up wallpaper.
-
-In the **1.18.1 bench build**, the main menu itself scans for video, control links and Remote ID. It is the default startup screen. **Settings → Start page** lets you boot into a different page. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page)
+3. The board opens the scanning **Main Menu** by default and cycles through video, control links and Remote ID.
+4. Tap **Analog Video** to open Video Link Scanner, or tap **Settings** to select a startup page, orientation or wallpaper. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page)
 
 | Screen | What it does |
 | --- | --- |
@@ -25,6 +23,6 @@ In the **1.18.1 bench build**, the main menu itself scans for video, control lin
 | RemoteID Check | Lists recent broadcasts heard over Wi-Fi or Bluetooth LE. |
 | Signal Log | Shows saved detections and exports them to microSD. |
 | Composite Bench | Previews grayscale patterns and provides an optional wired composite test signal. |
-| Settings | Controls orientation, touch calibration, wallpaper, the LED test and auto rescan. |
+| Settings | Controls startup page, orientation, touch calibration, wallpaper, the LED test and auto rescan. It also opens [Signal Calibration](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Signal-Calibration). |
 
-For a first analog check, select **Manual**, open **Channel**, and tune to the preset or frequency of your own test source. Give the preview time to fill after sync is confirmed. [Video Link Scanner](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Video-Link-Scanner)
+For a first analog check, tap **Analog Video**, select **Manual**, open **Channel**, and tune to the preset or frequency of your own test source. Give the preview time to fill after sync is confirmed. [Video Link Scanner](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Video-Link-Scanner)

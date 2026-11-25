@@ -1,12 +1,12 @@
 # FPV Scout Wiki
 
-FPV Scout is a standalone receiver for the **RockBase NM-CYD-C5**. It starts in Video Link Scanner, where it can sweep analog FPV presets, show a grayscale picture, and flag likely digital RF activity. Tap **Back** for the other receive modes, settings and bench tools.
+FPV Scout is a standalone receiver for the **RockBase NM-CYD-C5**. The scanning main menu checks analog video, digital video, control links and Remote ID. Tap a result to open its dedicated scanner, or choose a shortcut for settings and bench tools.
 
 [Install FPV Scout](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery) · [Download the offline installer](https://github.com/VALE-SOLUTIONS/FPV-Scout/releases/latest/download/FPV-Scout-Offline-Flasher.html) · [See all features](https://github.com/VALE-SOLUTIONS/FPV-Scout#features)
 
-![Portrait main menu](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.17.0/docs/img/scout-menu.png)
+![Portrait main menu](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/FPV-Scout/images/1.19.0/scout-menu.png)
 
-The screenshots use simulated signals. The released firmware guide covers **FPV Scout 1.17.0**. The **Scan All and Start Page** walkthrough covers the scanning main menu and analog recheck in the **1.18.1 bench build**. [Release notes](https://github.com/VALE-SOLUTIONS/FPV-Scout/releases/tag/v1.17.0)
+This wiki covers **FPV Scout 1.19.0**. The firmware-rendered screenshots use simulated signals. [Release notes](https://github.com/VALE-SOLUTIONS/FPV-Scout/releases/tag/v1.19.0)
 
 ## Set up your board
 
@@ -25,6 +25,7 @@ The screenshots use simulated signals. The released firmware guide covers **FPV 
 
 ## Customize, test and build
 
+- [Signal Calibration](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Signal-Calibration) walks through capturing and saving a separate bench reference for video, control links and Remote ID.
 - [Settings and Wallpapers](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Settings-and-Wallpapers) covers orientation, calibration, the LED and microSD images.
 - [Composite Bench](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Composite-Bench) covers the on-screen preview and wired PAL/NTSC patterns.
 - [Troubleshooting](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Troubleshooting) lists fixes for USB, video, touch and SD issues.

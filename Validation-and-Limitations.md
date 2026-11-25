@@ -1,4 +1,11 @@
-## What was checked for v1.17.0
+## What was checked for v1.19.0
+
+- The release application matches the app write-verified on the RockBase CYD byte for byte.
+- The CYD calibrated a live analog bench feed and returned to scanning with zero reported capture errors. The revised digital measurement rejected a persistent analog feed.
+- Host tests exercised saved references and simulated positive measurements for digital video, control links and Remote ID. Live positive calibration checks for those three tools remain open.
+- The offline HTML worked in Chrome with networking disabled. Simulated serial tests covered device checks, backup, verified writes and write-failure recovery.
+
+## Earlier v1.17.0 checks
 
 - The standard release application was written to the RockBase CYD and verified against the flashed bytes. During the post-flash analog bench check, all 118 source rows were filled with zero reported capture errors.
 - Fullscreen entry and exit were exercised on the CYD. Host tests checked the overlay, touch navigation and both orientations.
@@ -18,4 +25,4 @@
 
 The UI screenshots use simulated signals to show layout. Spectrum and signal readouts are mode-specific relative measurements. Bench results apply to the tested setup.
 
-[Full hardware and regression validation record](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.17.0/docs/validation.md)
+[Full hardware and regression validation record](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.19.0/docs/validation.md)

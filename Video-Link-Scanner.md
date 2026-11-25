@@ -10,7 +10,7 @@ The analog preview uses grayscale PAL or NTSC samples. After the receiver finds 
 
 Tap the picture to enter fullscreen. The scanner hides its buttons and leaves a transparent frequency, RSSI and LQ readout. Portrait preserves the picture's proportions. Landscape fills the screen. Tap again to return to the scanner.
 
-![Analog video preview in landscape](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.17.0/docs/img/scout-video-found-landscape.png)
+![Analog video preview in landscape](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.19.0/docs/img/scout-video-found-landscape.png)
 
 ## Read the lock
 
@@ -21,10 +21,10 @@ Tap the picture to enter fullscreen. The scanner hides its buttons and leaves a 
 
 The status moves through **Recovering** and **Sync lost** as sync remains absent. With **Auto rescan** on, five seconds without qualifying sync starts a new sweep from either an automatic or manual lock. Turn the option off in Settings to keep a specific frequency while working on your source.
 
-The **1.18.1 bench build** also rechecks a held Auto channel when LQ stays low while sync is still present. Scout keeps the last picture visible and compares the held channel with up to three alternatives ranked by signal strength. It switches when another confirmed video signal shows a clear improvement. [Rechecking example](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page#5-when-analog-lq-drops)
+The scanner also rechecks a held Auto channel when LQ stays low while sync is still present. Scout keeps the last picture visible and compares the held channel with up to three alternatives ranked by signal strength. It switches when another confirmed video signal shows a clear improvement. [Rechecking example](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page#5-when-analog-lq-drops)
 
 ## Digital video activity
 
 **Digital signal** is an unconfirmed wideband RF alert. It can include Wi-Fi or other transmitters. **Likely DJI O4** and **Likely Avatar** are experimental timing matches. A **Medium confidence** label means timing evidence repeated, and is qualitative. Digital checks cover part of the 5.8 GHz scan and display activity and estimated frequency. Confirmed analog video takes priority. The current release displays analog pictures and uses digital detections for alerts.
 
-[Digital alert coverage](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.17.0/docs/scanner.md#digital-rf-alerts-in-1129) · [Validation and Limitations](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Validation-and-Limitations)
+[Digital alert coverage](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.19.0/docs/scanner.md#digital-rf-alerts-in-1129) · [Validation and Limitations](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Validation-and-Limitations)

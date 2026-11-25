@@ -18,6 +18,7 @@
 
 **Settings and development**
 
+- [Signal Calibration](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Signal-Calibration)
 - [Settings and Wallpapers](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Settings-and-Wallpapers)
 - [Composite Bench](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Composite-Bench)
 - [Build from Source](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Build-from-Source)

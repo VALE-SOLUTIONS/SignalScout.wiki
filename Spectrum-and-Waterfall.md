@@ -4,7 +4,7 @@ Tap the graph above the picture to switch between **Sweep** and **Waterfall**. T
 
 The graph covers **5.362–5.945 GHz**, with **5.8 GHz** at the center and an amber marker at the tuned frequency. Each half has its own frequency scale. If a held analog picture needs to recover, the receiver can pause spectrum retunes to give video capture priority.
 
-![Waterfall above analog video](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.17.0/docs/img/scout-waterfall.png)
+![Waterfall above analog video](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.19.0/docs/img/scout-waterfall.png)
 
 ## Dedicated Spectrum screen
 
@@ -20,4 +20,4 @@ From the main menu, open **Spectrum** to see the trace and waterfall together. T
 
 Changing the band clears the waterfall history. Compare readings in the same mode and setup, since levels are relative. A peak indicates observed RF energy. Use the receiver mode and the relevant sync or timing evidence to interpret it.
 
-![Spectrum trace and waterfall](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.17.0/docs/img/scout-spectrum.png)
+![Spectrum trace and waterfall](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.19.0/docs/img/scout-spectrum.png)
