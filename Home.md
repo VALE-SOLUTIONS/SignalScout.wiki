@@ -6,7 +6,7 @@ FPV Scout is a standalone receiver for the **RockBase NM-CYD-C5**. It starts in 
 
 ![Portrait main menu](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.17.0/docs/img/scout-menu.png)
 
-The screenshots use simulated signals. This wiki describes **FPV Scout 1.17.0**. [Release notes](https://github.com/VALE-SOLUTIONS/FPV-Scout/releases/tag/v1.17.0)
+The screenshots use simulated signals. The released firmware guide covers **FPV Scout 1.17.0**. The **Scan All and Start Page** walkthrough covers the **1.18.0 bench build**. [Release notes](https://github.com/VALE-SOLUTIONS/FPV-Scout/releases/tag/v1.17.0)
 
 ## Set up your board
 
@@ -15,6 +15,7 @@ The screenshots use simulated signals. This wiki describes **FPV Scout 1.17.0**.
 
 ## Use the scanners
 
+- [Scan All and Start Page](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page) shows how to open Scan All, follow a result and choose a startup screen, with step-by-step screenshots.
 - [Video Link Scanner](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Video-Link-Scanner) covers Auto, signal lock, fullscreen video and digital alerts.
 - [Channels and Manual Tuning](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Channels-and-Manual-Tuning) has the 48 preset frequencies and direct tuning instructions.
 - [Spectrum and Waterfall](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Spectrum-and-Waterfall) explains both graphs and their scales.

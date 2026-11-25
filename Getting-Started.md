@@ -15,6 +15,8 @@ Get the latest offline HTML, open it from disk and choose **Connect board**. Sav
 3. The board opens **Video Link Scanner** in Auto. The channel indicator changes as the scan progresses.
 4. Tap **Back** to open the main menu. Enter **Settings** to pick an orientation or set up wallpaper.
 
+In the **1.18.0 bench build**, the main menu also has **Scan All**. **Settings → Start page** selects the screen to open at power-on. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page)
+
 | Screen | What it does |
 | --- | --- |
 | Video Link Scanner | Sweeps analog presets, opens an analog picture on confirmed sync, and reports likely digital RF activity. |

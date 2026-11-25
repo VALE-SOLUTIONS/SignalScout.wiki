@@ -8,6 +8,7 @@
 
 **Scanners and Signal Log**
 
+- [Scan All and Start Page](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page)
 - [Video Link Scanner](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Video-Link-Scanner)
 - [Channels and Manual Tuning](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Channels-and-Manual-Tuning)
 - [Spectrum and Waterfall](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Spectrum-and-Waterfall)
