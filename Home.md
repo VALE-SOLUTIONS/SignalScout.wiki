@@ -1,0 +1,1 @@
+Welcome to the FPV Scout wiki. [See the FPV Scout 1.17.0 release](https://github.com/VALE-SOLUTIONS/FPV-Scout/releases/tag/v1.17.0).
