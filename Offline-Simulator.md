@@ -5,12 +5,12 @@
 ## Try a video scan
 
 1. On the simulated CYD, tap **Analog Video** and wait for R4 to lock. Tap the graph to switch between the sweep and waterfall. Tap the picture to enter and exit fullscreen.
-2. In **Bench signals**, enable the second analog source and lower **R4 quality** below 81%. Watch **Rechecking** compare the two sources and move to B5 if its video is cleaner.
+2. In **Bench signals → Analog Video**, choose a different **Band** and **Channel** to move the demo source. With **Auto rescan** enabled, the scanner waits through the sync-loss timeout and reacquires the source on its new channel. Lower **Analog LQ** below 81% to see a recheck while the source stays on the same channel.
 3. Tap **Manual**, then **Channel** to choose a preset or enter a frequency. Tap **Autoscan** to resume automatic scanning.
 
 ## Explore the other screens
 
-- Enable **Digital Video**, **Control Links** or **Remote ID** in **Bench signals**. The matching main-menu card reports the demo signal after its scan phase.
+- Enable **Digital Video**, **Control Links** or **Remote ID** in **Bench signals**. Each detected main-menu result appears in bold green with simulated RSSI in dBm and LQ. The digital and Remote ID LQ values illustrate detection consistency for the demo.
 - Open **Settings → Signal Calibration**. For a video or control reference, turn off its demo source before taking the baseline. Turn it on for the signal check. The Remote ID tool uses **Listen** and **Use results**.
 - Open **Signal Log** to inspect detection details or download a CSV to your computer. On browsers that allow local storage for offline files, settings, calibration references and log entries survive reload.
 - To check the startup setting, choose **Settings → Start page**, then click **Restart simulated CYD**.
