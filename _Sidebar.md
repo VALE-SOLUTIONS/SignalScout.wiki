@@ -3,6 +3,7 @@
 **Setup**
 
 - [Getting Started](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Getting-Started)
+- [Offline Simulator](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Offline-Simulator)
 - [Installation and Recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery)
 - [Troubleshooting](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Troubleshooting)
 
