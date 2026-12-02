@@ -1,0 +1,47 @@
+The **RockBase NM-CYD-C5** is the reference board for FPV Scout and the only one with a release and offline installer (1.19.0). The rest of this wiki describes it unless a page says otherwise. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants).
+
+## Hardware
+
+| Part | Detail |
+| --- | --- |
+| Module | ESP32-C5-WROOM-1-N16R8, dual-band 2.4 / 5 GHz radio |
+| Memory | 16 MB flash, 8 MB PSRAM |
+| Display | 2.8" 240 × 320 ST7789 IPS SPI LCD, portrait or landscape |
+| Touch | XPT2046 resistive, calibrated per orientation |
+| LED | WS2812 RGB on GPIO27 |
+| Sound | Speaker on GPIO26 |
+| Storage | microSD slot (FAT32 / exFAT) |
+| Buttons | **BOOT** (GPIO28) and **RESET** |
+| Extras | P5 connector for the wired composite (PAL/NTSC) bench output |
+
+### Pins used by Scout
+
+| Function | GPIO |
+| --- | --- |
+| LCD SCK / MOSI / MISO | 6 / 7 / 2 |
+| LCD CS / DC | 23 / 24 (reset is tied to EN) |
+| Backlight | 25 |
+| Touch CS / IRQ | 1 / 3 |
+| SD CS | 10 |
+| RGB LED | 27 |
+| Speaker | 26 |
+| BOOT | 28 |
+
+## Features
+
+Everything in this wiki works on this board: the scanning [Main Menu](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page), [Video Link Scanner](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Video-Link-Scanner) with fullscreen video, the [Spectrum and Waterfall](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Spectrum-and-Waterfall) pages, [Control Links](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Control-Link-Scanner), [Remote ID](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/RemoteID-Check), the [Signal Log](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Signal-Log-and-CSV) with microSD export, [wallpapers](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Settings-and-Wallpapers), [Signal Calibration](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Signal-Calibration) and the [Composite Bench](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Composite-Bench).
+
+Builds from `main` (not yet released) add:
+
+- The **colour signal LED**: yellow analog, orange digital, green control link, blue Remote ID, flashing faster for stronger signals.
+- **LED On / Off** and **Sound On / Off** in Settings. Sound clicks the speaker with each LED flash.
+- **Portrait / Landscape** plus a **Flip** button for 180° rotation; touch follows.
+- A faster analog waterfall on the scan page.
+
+Details: [Board Variants → New on main](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants#new-on-main-for-all-boards).
+
+## Install and build
+
+- Release: use the offline HTML installer. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery)
+- From source: `firmware/sdkconfig.scout` with ESP-IDF 6.0.2. [Build from Source](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Build-from-Source)
+- The board's native USB keeps working while Scout runs, so app-only updates flash without pressing any buttons. Use BOOT + RESET download mode only for recovery.
