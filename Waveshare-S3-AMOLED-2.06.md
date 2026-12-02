@@ -16,34 +16,35 @@
 
 The watch runs the same S3 Scout as the [S3-C5 dual board](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants#s3-c5-dual-board): Main Menu, 2.4 GHz scanning, Control Links, Wi-Fi and Bluetooth Remote ID, Spectrum, Signal Log, pairing and Geiger sound packs.
 
-- **2.4 GHz only on its own.** The ESP32-S3 has no 5 GHz radio. Pair an optional C5 board (XIAO ESP32-C5, ESP32-C5 SuperMini or C5 Mini) for 5.8 GHz video sweeps: Settings → **C5 connection**. It can also be wired; see [Wiring a C5 receiver](#wiring-a-c5-receiver).
+- **2.4 GHz only on its own.** The ESP32-S3 has no 5 GHz radio. Add an optional C5 board (XIAO ESP32-C5, NiceMCU C5 Mini or C5 SuperMini) for 5.8 GHz: wired by default, or paired wirelessly. See [Wiring a C5 receiver](#wiring-a-c5-receiver).
 - **Display:** the UI is scaled to the AMOLED and kept 24 pixels in from every edge so nothing is clipped by the rounded corners. The margin is filled with the UI background and ignores touch. Portrait and landscape both work.
 - **Status strip:** on every page it shows the C5 state at the left, battery voltage in the centre, and a battery bar with percentage at the right. The percentage is the AXP2101's estimate; unavailable readings show `--%`.
 - **Gestures:** swipe right = Back, swipe left on Spectrum = change band, swipe up/down in Signal Log = page.
 
 ## Wiring a C5 receiver
 
-Pairing over the air needs no wires. The optional wire adds a one-way UART for 2.4/5.8 GHz sweep reports (460800 baud, 3.3 V logic).
+The watch talks to its C5 over a wire by default. Sweeps, video snapshots and firmware updates all go over it, and neither board transmits: both radios only receive. Wireless is still available as a setting (below).
 
 ![C5 receiver to AMOLED 2.06 wiring](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/FPV-Scout/images/c5-to-amoled206-wiring.svg)
 
-The watch has no GPIO header, so solder to Waveshare's reserved debug pads on the back.
+The watch has no GPIO header, so solder to Waveshare's reserved debug pads on the back. Unplug USB and the battery first.
 
 | C5 board | C5 pin | Watch pad |
 | --- | --- | --- |
 | Seeed XIAO ESP32-C5 | D6 (TX, GPIO11) | U0RXD (GPIO44) |
-| ESP32-C5 SuperMini or C5 Mini | the pin marked 11 / TX | U0RXD (GPIO44) |
+| Seeed XIAO ESP32-C5 | D7 (RX, GPIO12) | U0TXD (GPIO43) |
+| NiceMCU C5 Mini or C5 SuperMini | TX (GPIO11) | U0RXD (GPIO44) |
+| NiceMCU C5 Mini or C5 SuperMini | RX (GPIO12) | U0TXD (GPIO43) |
 | any | GND | GND |
 
-1. Unplug USB and the battery before soldering.
-2. Flash the C5 with the dual-board C5 image (`firmware/s3-c5/c5`). Fit the XIAO's U.FL antenna.
-3. Wire C5 **TX (GPIO11)** to the watch's **U0RXD (GPIO44)** pad, and **GND** to **GND**. Never connect a C5 output to U0TXD (GPIO43), which is the watch's TX.
-4. Power the C5 from its own USB supply.
-5. Pair the C5 in Settings → **C5 connection** as well. The wire carries sweep reports only; analog video and digital checks still use the wireless link.
+- **All three wires are needed.** The watch sends requests down GPIO43; the C5 answers on GPIO11.
+- **Power the C5 separately:** its own USB, a small LiPo on the XIAO's battery pads, or the C5 Mini's 5V/VIN. On the bench a XIAO wired to the watch's VCC3V3 pad did not start, with or without the watch battery. Don't use the VBUS pad either; it is only live while the watch is on USB.
+- **Flash the C5 once over USB** with a current receiver build (two app slots, USB console off). After that it can be updated over the wire.
+- **Switching to wireless:** Settings → **C5 connection** → **Connection**. Both boards restart. Holding the C5's BOOT for 10 seconds forces it back to wireless if it has no wire.
 
-Powering the C5's 5V pin from the watch's VBUS pad is untested. VBUS is only known to be live while the watch is on USB, and the watch battery's headroom for a C5 radio is unknown. The SuperMini has no published pinout that we could confirm, so check its silkscreen for GPIO11. The XIAO pinout is from the [Seeed wiki](https://wiki.seeedstudio.com/xiao_esp32c5_getting_started/); the watch pads are from [Waveshare's documentation](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06).
-The watch can also update its paired C5 wirelessly: [Updating the C5 wirelessly](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants#updating-the-c5-wirelessly).
+Bench results (XIAO on its own USB power): the wired link stayed up with steady sweeps, full-size video snapshots worked even while the watch listened for Remote ID, and an 821 KB update over the wire took 72 seconds. The XIAO pinout is from the [Seeed wiki](https://wiki.seeedstudio.com/xiao_esp32c5_getting_started/); the watch pads are from [Waveshare's documentation](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06). [Full details](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/s3-c5.md#wired-link-default)
 
+The watch can also update its C5: [Updating the C5](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants#updating-the-c5).
 ## Voice warnings
 
 Optional spoken callouts: Home → **Sound** (or Settings → **Geiger sound**) → **Voice Off / On**. **Test** plays a sample even while voice is off. Voice is off on a fresh install and the choice is saved.
@@ -89,4 +90,4 @@ USB diagnostics: `UI VOICE?`, `UI VOICE 0`, `UI VOICE 1`, `UI VOICE TEST`, `UI B
 
 ## Tested so far
 
-Flash, display, the inset layout, the battery bar, voice settings and voice playback were checked on a real watch, and the voice was confirmed to sound good. Real finger-touch feel, battery accuracy against a meter, and pairing with a C5 have not been checked. [Full notes](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/amoled206.md)
+Flash, display, the inset layout, the battery bar, voice settings and voice playback were checked on a real watch, and the voice was confirmed to sound good. A XIAO C5 was tested wired and wireless, including firmware updates over both. Real finger-touch feel and battery accuracy against a meter have not been checked. [Full notes](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/amoled206.md)

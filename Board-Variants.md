@@ -13,8 +13,8 @@ Features added on `main` since 1.19.0 that apply to the C5 boards are listed und
 
 Two boards working together: a **Waveshare ESP32-S3-Touch-LCD-1.69** runs the Scout UI, 2.4 GHz scanning, Control Links and Wi-Fi/Bluetooth Remote ID, while a **C5 Mini** sweeps 5362–5945 MHz and sends sweep reports and IQ snapshots to the S3 for the analog and digital classifiers.
 
-- **Pairing:** Settings → **C5 connection**. *Auto pair* accepts a nearby unpaired C5 powered within three seconds of the S3; *Confirm once* shows the C5's MAC for you to confirm. Saved pairs reconnect on later starts. **Forget paired C5** clears it.
-- **Link:** encrypted ESP-NOW by default. An optional one-way UART (C5 GPIO11 TX → S3 GPIO44 RX, plus GND, 460800 baud) carries sweep reports only. Never wire the C5 TX to S3 GPIO11, which is touch SDA.
+- **Pairing (wireless mode):** Settings → **C5 connection**. *Auto pair* accepts a nearby unpaired C5 powered within three seconds of the S3; *Confirm once* shows the C5's MAC for you to confirm. Saved pairs reconnect on later starts. **Forget paired C5** clears it.
+- **Link:** wired by default: C5 TX (GPIO11) → S3 GPIO44, S3 GPIO43 → C5 RX (GPIO12), plus GND, at 921600 baud. Everything goes over the wire and neither radio transmits. Wireless (encrypted ESP-NOW) is a setting under Settings → **C5 connection** → **Connection**. Never wire anything to S3 GPIO11, which is touch SDA on the 1.69 board.
 - **Status strip:** every page shows the measured S3 battery voltage (top right) and **C5 connected / paused / waiting**.
 - **Touch gestures:** swipe right = Back, swipe left on Spectrum = change band, swipe up/down in Signal Log = page.
 - **Sound packs:** Settings → **Geiger sound** (or Home → **Sound**) picks Classic, Cricket, Scritch, Warble or Ticking. Lower pitch means 2.4 GHz, higher pitch means 5.8 GHz.
@@ -23,14 +23,14 @@ Two boards working together: a **Waveshare ESP32-S3-Touch-LCD-1.69** runs the Sc
 
 Video over the wireless link is a progressively rebuilt grayscale snapshot, not continuous video. Ready-built images are in [`firmware/s3-c5`](https://github.com/VALE-SOLUTIONS/FPV-Scout/tree/main/firmware/s3-c5). Full guide, build commands and USB diagnostics: [S3-C5 guide](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/s3-c5.md) · [Validation notes](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/s3-c5-validation.md)
 
-## Updating the C5 wirelessly
+## Updating the C5
 
-The S3 board or the AMOLED 2.06 watch can update its paired C5 over the air. The C5 only accepts an update when someone asks for it on one of the two boards:
+The S3 board or the AMOLED 2.06 watch can update its C5 over the wire, or over the air in wireless mode. The C5 only accepts an update when someone asks for it on one of the two boards:
 
 - **On the S3 or watch:** Settings → **C5 connection** → **Update C5**, then **Update**.
 - **On the C5:** hold its **BOOT** button for 3 seconds while it is running. That opens a 60-second window, and the S3 or watch starts the update by itself.
 
-Any other request is refused. The C5 Link page shows the percentage, then **C5 updated, restarting**. Keep both boards powered and stay on that page. On the bench, an 821 KB update took about one to one and a half minutes, and the C5 kept its pairing.
+Any other request is refused. The C5 Link page shows the percentage, then **C5 updated, restarting**. Keep both boards powered and stay on that page. On the bench, an 821 KB update took 72 seconds over the wire and one to one and a half minutes wirelessly.
 
 One-time setup:
 
