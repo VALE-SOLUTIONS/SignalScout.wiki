@@ -2,6 +2,7 @@
 
 **Setup**
 
+- [Board Variants](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants)
 - [Getting Started](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Getting-Started)
 - [Offline Simulator](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Offline-Simulator)
 - [Installation and Recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery)
