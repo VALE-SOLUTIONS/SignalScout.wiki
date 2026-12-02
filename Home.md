@@ -10,7 +10,7 @@ This wiki covers **FPV Scout 1.19.0**. The firmware-rendered screenshots use sim
 
 ## Set up your board
 
-- [Board Variants](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants) compares every supported board, with pages for the [NM-CYD-C5](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/NM-CYD-C5), the [Waveshare C5 LCD 1.47](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-C5-LCD-1.47) and the [Waveshare S3 AMOLED 2.06 watch](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-S3-AMOLED-2.06). It also covers the S3-C5 dual board and the colour LED, sound and flip options added on `main` since 1.19.0.
+- [Board Variants](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants) compares every supported board, with pages for the [NM-CYD-C5](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/NM-CYD-C5), the [Waveshare C5 LCD 1.47](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-C5-LCD-1.47) the [Waveshare S3 AMOLED 2.06 watch](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-S3-AMOLED-2.06) and the screenless [Headless C5 Mini](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Headless-C5-Mini). It also covers the S3-C5 dual board and the colour LED, sound and flip options added on `main` since 1.19.0.
 - [Getting Started](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Getting-Started) covers the supported board, first boot and touch controls.
 - [Offline Simulator](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Offline-Simulator) lets you try the controls with demo signals in a standalone HTML file.
 - [Installation and Recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery) covers the offline installer, backup, manual download mode, flashing and restoring.

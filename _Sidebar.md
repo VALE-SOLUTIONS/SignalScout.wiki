@@ -6,6 +6,7 @@
   - [NM-CYD-C5](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/NM-CYD-C5)
   - [Waveshare C5 LCD 1.47](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-C5-LCD-1.47)
   - [Waveshare S3 AMOLED 2.06](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-S3-AMOLED-2.06)
+  - [Headless C5 Mini](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Headless-C5-Mini)
 - [Getting Started](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Getting-Started)
 - [Offline Simulator](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Offline-Simulator)
 - [Installation and Recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery)
