@@ -33,4 +33,5 @@ This wiki covers **FPV Scout 1.19.0**. The firmware-rendered screenshots use sim
 - [Troubleshooting](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Troubleshooting) lists fixes for USB, video, touch and SD issues.
 - [Build from Source](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Build-from-Source) covers the release configuration, host tests and offline installer build.
 - [Validation and Limitations](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Validation-and-Limitations) explains what the bench and host tests established.
+- [Roadmap](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Roadmap) lists planned work: sleep mode, brightness and volume controls, C5 wiring diagrams for the 2.06 watch and a full model comparison.
 - [Credits and License](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Credits-and-License) covers the upstream projects and distribution terms.

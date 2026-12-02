@@ -4,7 +4,7 @@ FPV Scout runs on four hardware setups. The **RockBase NM-CYD-C5** is the releas
 | --- | --- | --- | --- | --- |
 | [RockBase NM-CYD-C5](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/NM-CYD-C5) | ESP32-C5, 16 MB flash, 8 MB PSRAM | 2.8" 240 × 320, resistive touch | 2.4 + 5.8 GHz | Released (1.19.0) |
 | [Waveshare ESP32-C5-LCD-1.47](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-C5-LCD-1.47) | ESP32-C5HF4, 4 MB flash, no PSRAM | 1.47" 172 × 320, BOOT button + optional rotary encoder | 2.4 + 5.8 GHz | Experimental, `main` |
-| [Waveshare ESP32-S3-Touch-AMOLED-2.06 watch](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-S3-AMOLED-2.06) | ESP32-S3, 32 MB flash, 8 MB PSRAM | 2.06" 410 × 502 AMOLED, capacitive touch, voice warnings | 2.4 GHz (5.8 GHz with a paired C5 Mini) | Experimental, `amoled206-voice` branch |
+| [Waveshare ESP32-S3-Touch-AMOLED-2.06 watch](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-S3-AMOLED-2.06) | ESP32-S3, 32 MB flash, 8 MB PSRAM | 2.06" 410 × 502 AMOLED, capacitive touch, voice warnings | 2.4 GHz (5.8 GHz with a paired C5 Mini) | Experimental, `main` |
 | [S3-C5 dual board](#s3-c5-dual-board) | Waveshare ESP32-S3-Touch-LCD-1.69 + C5 Mini | 1.69" 240 × 280, capacitive touch | 2.4 GHz on the S3, 5.8 GHz on the C5 | Experimental, `main` |
 
 Features added on `main` since 1.19.0 that apply to the C5 boards are listed under [New on main for all boards](#new-on-main-for-all-boards).

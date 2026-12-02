@@ -28,4 +28,5 @@
 - [Composite Bench](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Composite-Bench)
 - [Build from Source](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Build-from-Source)
 - [Validation and Limitations](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Validation-and-Limitations)
+- [Roadmap](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Roadmap)
 - [Credits and License](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Credits-and-License)
