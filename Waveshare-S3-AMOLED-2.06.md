@@ -42,6 +42,8 @@ The watch has no GPIO header, so solder to Waveshare's reserved debug pads on th
 5. Pair the C5 in Settings → **C5 connection** as well. The wire carries sweep reports only; analog video and digital checks still use the wireless link.
 
 Powering the C5's 5V pin from the watch's VBUS pad is untested. VBUS is only known to be live while the watch is on USB, and the watch battery's headroom for a C5 radio is unknown. The SuperMini has no published pinout that we could confirm, so check its silkscreen for GPIO11. The XIAO pinout is from the [Seeed wiki](https://wiki.seeedstudio.com/xiao_esp32c5_getting_started/); the watch pads are from [Waveshare's documentation](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06).
+The watch can also update its paired C5 wirelessly: [Updating the C5 wirelessly](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants#updating-the-c5-wirelessly).
+
 ## Voice warnings
 
 Optional spoken callouts: Home → **Sound** (or Settings → **Geiger sound**) → **Voice Off / On**. **Test** plays a sample even while voice is off. Voice is off on a fresh install and the choice is saved.

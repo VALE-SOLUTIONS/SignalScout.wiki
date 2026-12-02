@@ -23,6 +23,26 @@ Two boards working together: a **Waveshare ESP32-S3-Touch-LCD-1.69** runs the Sc
 
 Video over the wireless link is a progressively rebuilt grayscale snapshot, not continuous video. Ready-built images are in [`firmware/s3-c5`](https://github.com/VALE-SOLUTIONS/FPV-Scout/tree/main/firmware/s3-c5). Full guide, build commands and USB diagnostics: [S3-C5 guide](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/s3-c5.md) · [Validation notes](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/s3-c5-validation.md)
 
+## Updating the C5 wirelessly
+
+The S3 board or the AMOLED 2.06 watch can update its paired C5 over the air. The C5 only accepts an update when someone asks for it on one of the two boards:
+
+- **On the S3 or watch:** Settings → **C5 connection** → **Update C5**, then **Update**.
+- **On the C5:** hold its **BOOT** button for 3 seconds while it is running. That opens a 60-second window, and the S3 or watch starts the update by itself.
+
+Any other request is refused. The C5 Link page shows the percentage, then **C5 updated, restarting**. Keep both boards powered and stay on that page. On the bench, an 821 KB update took about one to one and a half minutes, and the C5 kept its pairing.
+
+One-time setup:
+
+1. Flash the C5 over USB once with a current build. It gets two firmware slots; a C5 on the old layout answers **C5 needs one USB flash first**.
+2. Install the S3 or watch firmware once with its full partition table, which adds a `c5fw` storage area.
+3. Copy the C5 image onto the S3 or watch, and again whenever the C5 firmware changes:
+
+```powershell
+python -m esptool --chip esp32s3 -p <port> write-flash 0x310000 <c5 build>\fpv_scout.bin
+```
+
+There is no automatic rollback: if a new C5 image misbehaves, reflash it over USB. [Full details](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/s3-c5.md#updating-the-c5-over-the-link)
 ## New on main for all boards
 
 ### Colour signal LED
