@@ -1,6 +1,6 @@
 # Offline Simulator
 
-[Download FPV-Scout-Offline-Simulator.html](https://github.com/VALE-SOLUTIONS/FPV-Scout/releases/download/v1.19.0/FPV-Scout-Offline-Simulator.html) and open the saved file in Chrome or Edge. The simulator uses the FPV Scout 1.19.0 screen layout and demo signals. It runs offline and needs no board.
+[Download SignalScout-Offline-Simulator.html](https://github.com/VALE-SOLUTIONS/SignalScout/releases/download/v1.19.0/SignalScout-Offline-Simulator.html) and open the saved file in Chrome or Edge. The simulator uses the SignalScout 1.19.0 screen layout and demo signals. It runs offline and needs no board.
 
 ## Try a video scan
 
@@ -15,4 +15,4 @@
 - Open **Signal Log** to inspect detection details or download a CSV to your computer. On browsers that allow local storage for offline files, settings, calibration references and log entries survive reload.
 - To check the startup setting, choose **Settings → Start page**, then click **Restart simulated CYD**.
 
-The simulator illustrates the controls and detection states. Use a real CYD to measure RF performance, video reception or bootloader behavior. [Scanner guide](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page) · [FPV Scout source](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/tools/offline-simulator/FPV-Scout-Offline-Simulator.html)
+The simulator illustrates the controls and detection states. Use a real CYD to measure RF performance, video reception or bootloader behavior. [Scanner guide](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page) · [SignalScout source](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/tools/offline-simulator/SignalScout-Offline-Simulator.html)
