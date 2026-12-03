@@ -2,22 +2,22 @@
 
 - **Orientation** switches between portrait (240 × 320) and landscape (320 × 240). The selection persists across restarts.
 - **Calibrate touch** recalibrates the current orientation. Scout stores a separate calibration for each one.
-- When prompted, briefly hold the center of each calibration cross, then release. Hold **BOOT** while powering on normally to request calibration. The manual download-mode sequence uses **BOOT** with **RESET**. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery)
+- When prompted, briefly hold the center of each calibration cross, then release. Hold **BOOT** while powering on normally to request calibration. The manual download-mode sequence uses **BOOT** with **RESET**. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery)
 
-![Settings screen](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/FPV-Scout/images/1.19.0/scout-settings.png)
+![Settings screen](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-settings.png)
 
 ## Scanner behavior and LED
 
 - **Auto rescan** is on by default and saved across restarts. A fresh sweep starts after five seconds without qualifying video sync on a held analog channel. Turn it off to hold the frequency while a source recovers.
 - The red LED pulses from 1 to 30 Hz during an analog hold with recent sync. The rate follows relative spectral strength. **Test LED** plays 1, 5 and 30 Hz for one second each.
 
-Builds from `main` replace **Test LED** with **LED On / Off** and **Sound On / Off**, colour the LED by signal type, and add a **Flip** button beside Portrait / Landscape. [Board Variants](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants#new-on-main-for-all-boards)
+Builds from `main` replace **Test LED** with **LED On / Off** and **Sound On / Off**, colour the LED by signal type, and add a **Flip** button beside Portrait / Landscape. [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#new-on-main-for-all-boards)
 
-**Start page** cycles through the available screens and saves the visible selection for the next boot. **Main Menu** opens the scanning menu and **Video Scan** opens the dedicated video scanner. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page#4-choose-the-startup-page)
+**Start page** cycles through the available screens and saves the visible selection for the next boot. **Main Menu** opens the scanning menu and **Video Scan** opens the dedicated video scanner. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page#4-choose-the-startup-page)
 
 ## Signal Calibration
 
-Tap **Signal Calibration** to select and save a bench reference. Analog Video, Digital Video, Control Links and Remote ID have separate workflows. [Step-by-step guide](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Signal-Calibration)
+Tap **Signal Calibration** to select and save a bench reference. Analog Video, Digital Video, Control Links and Remote ID have separate workflows. [Step-by-step guide](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Signal-Calibration)
 
 ## Load your own wallpaper
 
@@ -28,4 +28,4 @@ Tap **Signal Calibration** to select and save a bench reference. Analog Video, D
 
 The root files `wallpaper.png` and `wallpaper.gif` are fallback choices when there are no eligible images in the folder. PNG takes priority there. The wallpaper uses a centered crop. Use 240 × 320 artwork for portrait or 320 × 240 for landscape to fit that orientation. Animated GIFs loop.
 
-For an SD mount error, reseat the card and check the filesystem. If the card mounts but an image fails, try a small PNG in `/wallpapers` and select it again. Over the USB console, `WALLPAPER?` reports status and `WALLPAPER RELOAD` retries loading from the main menu or Settings. [Troubleshooting](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Troubleshooting)
+For an SD mount error, reseat the card and check the filesystem. If the card mounts but an image fails, try a small PNG in `/wallpapers` and select it again. Over the USB console, `WALLPAPER?` reports status and `WALLPAPER RELOAD` retries loading from the main menu or Settings. [Troubleshooting](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Troubleshooting)
