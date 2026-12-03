@@ -13,4 +13,4 @@ Open **Control Link Scanner** from the main menu. It shows a live 2400–2490 MH
 
 This screen focuses on supported 2.4 GHz waveforms. ELRS FLRC, sub-GHz ELRS and Crossfire are outside its coverage. Use your own transmitter for a bench check. A RadioMaster T8L produced a **Likely ELRS** result on the CYD. The DJI check has synthetic timing coverage and still needs a live linked-controller test.
 
-Tap **Back** to stop this sweep. Select **Video Link Scanner** to resume analog and digital video monitoring. [Control link coverage](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.19.0/docs/scanner.md#control-link-scanner)
+Tap **Back** to stop this sweep. Select **Video Link Scanner** to resume analog and digital video monitoring. [Control link coverage](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.19.0/docs/scanner.md#control-link-scanner)
