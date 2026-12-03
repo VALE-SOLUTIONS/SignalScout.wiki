@@ -1,4 +1,4 @@
-**Experimental.** FPV Scout runs on the [Waveshare ESP32-S3-Touch-AMOLED-2.06](https://www.waveshare.com/esp32-s3-touch-amoled-2.06.htm) watch board from the `main` branch. It has no release or offline installer yet. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants).
+**Experimental.** SignalScout runs on the [Waveshare ESP32-S3-Touch-AMOLED-2.06](https://www.waveshare.com/esp32-s3-touch-amoled-2.06.htm) watch board from the `main` branch. It has no release or offline installer yet. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
 
 ## Hardware
 
@@ -14,7 +14,7 @@
 
 ## What it does
 
-The watch runs the same S3 Scout as the [S3-C5 dual board](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants#s3-c5-dual-board): Main Menu, 2.4 GHz scanning, Control Links, Wi-Fi and Bluetooth Remote ID, Spectrum, Signal Log, pairing and Geiger sound packs.
+The watch runs the same S3 Scout as the [S3-C5 dual board](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#s3-c5-dual-board): Main Menu, 2.4 GHz scanning, Control Links, Wi-Fi and Bluetooth Remote ID, Spectrum, Signal Log, pairing and Geiger sound packs.
 
 - **2.4 GHz only on its own.** The ESP32-S3 has no 5 GHz radio. Add an optional C5 board (XIAO ESP32-C5, NiceMCU C5 Mini or C5 SuperMini) for 5.8 GHz: wired by default, or paired wirelessly. See [Wiring a C5 receiver](#wiring-a-c5-receiver).
 - **Display:** the UI is scaled to the AMOLED and kept 24 pixels in from every edge so nothing is clipped by the rounded corners. The margin is filled with the UI background and ignores touch. Portrait and landscape both work.
@@ -25,7 +25,7 @@ The watch runs the same S3 Scout as the [S3-C5 dual board](https://github.com/VA
 
 The watch talks to its C5 over a wire by default. Sweeps, video snapshots and firmware updates all go over it, and neither board transmits: both radios only receive. Wireless is still available as a setting (below).
 
-![C5 receiver to AMOLED 2.06 wiring](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/FPV-Scout/images/c5-to-amoled206-wiring.svg)
+![C5 receiver to AMOLED 2.06 wiring](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/c5-to-amoled206-wiring.svg)
 
 The watch has no GPIO header, so solder to Waveshare's reserved debug pads on the back. Unplug USB and the battery first.
 
@@ -42,9 +42,9 @@ The watch has no GPIO header, so solder to Waveshare's reserved debug pads on th
 - **Flash the C5 once over USB** with a current receiver build (two app slots, USB console off). After that it can be updated over the wire.
 - **Switching to wireless:** Settings → **C5 connection** → **Connection**. Both boards restart. Holding the C5's BOOT for 10 seconds forces it back to wireless if it has no wire.
 
-Bench results (XIAO on its own USB power): the wired link stayed up with steady sweeps, full-size video snapshots worked even while the watch listened for Remote ID, and an 821 KB update over the wire took 72 seconds. The XIAO pinout is from the [Seeed wiki](https://wiki.seeedstudio.com/xiao_esp32c5_getting_started/); the watch pads are from [Waveshare's documentation](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06). [Full details](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/s3-c5.md#wired-link-default)
+Bench results (XIAO on its own USB power): the wired link stayed up with steady sweeps, full-size video snapshots worked even while the watch listened for Remote ID, and an 821 KB update over the wire took 72 seconds. The XIAO pinout is from the [Seeed wiki](https://wiki.seeedstudio.com/xiao_esp32c5_getting_started/); the watch pads are from [Waveshare's documentation](https://docs.waveshare.com/ESP32-S3-Touch-AMOLED-2.06). [Full details](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/s3-c5.md#wired-link-default)
 
-The watch can also update its C5: [Updating the C5](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants#updating-the-c5).
+The watch can also update its C5: [Updating the C5](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#updating-the-c5).
 ## Voice warnings
 
 Optional spoken callouts: Home → **Sound** (or Settings → **Geiger sound**) → **Voice Off / On**. **Test** plays a sample even while voice is off. Voice is off on a fresh install and the choice is saved.
@@ -80,14 +80,14 @@ From `espsoup`, with ESP-IDF 6.0.2:
 idf.py -B build-amoled206 -DIDF_TARGET=esp32s3 -DSCOUT_DUAL=ON '-DSDKCONFIG_DEFAULTS=sdkconfig.defaults;sdkconfig.defaults.esp32s3;sdkconfig.defaults.scout-s3;sdkconfig.defaults.scout-amoled206' build
 ```
 
-Prebuilt images are in [`firmware/amoled206`](https://github.com/VALE-SOLUTIONS/FPV-Scout/tree/main/firmware/amoled206). Flash them with:
+Prebuilt images are in [`firmware/amoled206`](https://github.com/VALE-SOLUTIONS/SignalScout/tree/main/firmware/amoled206). Flash them with:
 
 ```powershell
-python -m esptool --chip esp32s3 -p <port> --baud 921600 --after watchdog-reset write-flash --flash-mode dio --flash-size 32MB --flash-freq 80m 0x0 bootloader/bootloader.bin 0x8000 partition_table/partition-table.bin 0x10000 fpv_scout.bin
+python -m esptool --chip esp32s3 -p <port> --baud 921600 --after watchdog-reset write-flash --flash-mode dio --flash-size 32MB --flash-freq 80m 0x0 bootloader/bootloader.bin 0x8000 partition_table/partition-table.bin 0x10000 signal_scout.bin
 ```
 
 USB diagnostics: `UI VOICE?`, `UI VOICE 0`, `UI VOICE 1`, `UI VOICE TEST`, `UI BATTERY`, `UI FRAME`.
 
 ## Tested so far
 
-Flash, display, the inset layout, the battery bar, voice settings and voice playback were checked on a real watch, and the voice was confirmed to sound good. A XIAO C5 was tested wired and wireless, including firmware updates over both. Real finger-touch feel and battery accuracy against a meter have not been checked. [Full notes](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/amoled206.md)
+Flash, display, the inset layout, the battery bar, voice settings and voice playback were checked on a real watch, and the voice was confirmed to sound good. A XIAO C5 was tested wired and wireless, including firmware updates over both. Real finger-touch feel and battery accuracy against a meter have not been checked. [Full notes](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/amoled206.md)
