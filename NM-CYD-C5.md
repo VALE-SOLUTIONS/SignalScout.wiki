@@ -1,4 +1,4 @@
-The **RockBase NM-CYD-C5** is the reference board for FPV Scout and the only one with a release and offline installer (1.19.0). The rest of this wiki describes it unless a page says otherwise. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants).
+The **RockBase NM-CYD-C5** is the reference board for SignalScout and the only one with a release and offline installer (1.19.0). The rest of this wiki describes it unless a page says otherwise. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
 
 ## Hardware
 
@@ -29,7 +29,7 @@ The **RockBase NM-CYD-C5** is the reference board for FPV Scout and the only one
 
 ## Features
 
-Everything in this wiki works on this board: the scanning [Main Menu](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Scan-All-and-Start-Page), [Video Link Scanner](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Video-Link-Scanner) with fullscreen video, the [Spectrum and Waterfall](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Spectrum-and-Waterfall) pages, [Control Links](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Control-Link-Scanner), [Remote ID](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/RemoteID-Check), the [Signal Log](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Signal-Log-and-CSV) with microSD export, [wallpapers](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Settings-and-Wallpapers), [Signal Calibration](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Signal-Calibration) and the [Composite Bench](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Composite-Bench).
+Everything in this wiki works on this board: the scanning [Main Menu](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page), [Video Link Scanner](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Video-Link-Scanner) with fullscreen video, the [Spectrum and Waterfall](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Spectrum-and-Waterfall) pages, [Control Links](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Control-Link-Scanner), [Remote ID](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/RemoteID-Check), the [Signal Log](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Signal-Log-and-CSV) with microSD export, [wallpapers](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Settings-and-Wallpapers), [Signal Calibration](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Signal-Calibration) and the [Composite Bench](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Composite-Bench).
 
 Builds from `main` (not yet released) add:
 
@@ -38,10 +38,10 @@ Builds from `main` (not yet released) add:
 - **Portrait / Landscape** plus a **Flip** button for 180° rotation; touch follows.
 - A faster analog waterfall on the scan page.
 
-Details: [Board Variants → New on main](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants#new-on-main-for-all-boards).
+Details: [Board Variants → New on main](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#new-on-main-for-all-boards).
 
 ## Install and build
 
-- Release: use the offline HTML installer. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery)
-- From source: `firmware/sdkconfig.scout` with ESP-IDF 6.0.2. [Build from Source](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Build-from-Source)
+- Release: use the offline HTML installer. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery)
+- From source: `firmware/sdkconfig.scout` with ESP-IDF 6.0.2. [Build from Source](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Build-from-Source)
 - The board's native USB keeps working while Scout runs, so app-only updates flash without pressing any buttons. Use BOOT + RESET download mode only for recovery.
