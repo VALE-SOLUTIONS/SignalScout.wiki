@@ -6,7 +6,7 @@
 4. Tap **Tune** to apply the selection. **Back** returns to the scanner with the previous frequency.
 5. When already on a custom frequency, the arrows find the closest preset above or below it. **Auto scan** starts a fresh automatic sweep.
 
-![Band and channel picker](https://raw.githubusercontent.com/VALE-SOLUTIONS/FPV-Scout/v1.19.0/docs/img/scout-tune-channel.png)
+![Band and channel picker](https://raw.githubusercontent.com/VALE-SOLUTIONS/SignalScout/v1.19.0/docs/img/scout-tune-channel.png)
 
 ## Preset frequencies in MHz
 
@@ -21,4 +21,4 @@
 
 **F8 and R7** share 5880 MHz. Nearby presets can also decode the same analog signal. The Auto sweep checks the listed centers. Enter the exact frequency shown by your bench source when comparing picture quality.
 
-[Video Link Scanner](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Video-Link-Scanner) · [Preset table in source](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.19.0/espsoup/main/families/c5_c6_c61/cyd_ui.h#L22-L29)
+[Video Link Scanner](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Video-Link-Scanner) · [Preset table in source](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.19.0/espsoup/main/families/c5_c6_c61/cyd_ui.h#L22-L29)
