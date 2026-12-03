@@ -25,4 +25,4 @@
 
 The UI screenshots use simulated signals to show layout. Spectrum and signal readouts are mode-specific relative measurements. Bench results apply to the tested setup.
 
-[Full hardware and regression validation record](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/v1.19.0/docs/validation.md)
+[Full hardware and regression validation record](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.19.0/docs/validation.md)
