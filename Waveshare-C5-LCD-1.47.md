@@ -1,4 +1,4 @@
-**Experimental.** FPV Scout runs on the Waveshare ESP32-C5-LCD-1.47 from the `main` branch. There is no release or offline installer for it yet. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants).
+**Experimental.** SignalScout runs on the Waveshare ESP32-C5-LCD-1.47 from the `main` branch. There is no release or offline installer for it yet. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
 
 ## Hardware
 
@@ -45,7 +45,7 @@ Wire a standard quadrature encoder with a push switch: **A → IO15**, **B → I
 
 ## Colour LED
 
-The onboard RGB LED shows the signal type: yellow analog, orange digital, green control link, blue Remote ID. It flashes faster for stronger signals, Geiger-counter style. See [Board Variants → Colour signal LED](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Board-Variants#colour-signal-led).
+The onboard RGB LED shows the signal type: yellow analog, orange digital, green control link, blue Remote ID. It flashes faster for stronger signals, Geiger-counter style. See [Board Variants → Colour signal LED](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#colour-signal-led).
 
 ## Limits
 
@@ -68,4 +68,4 @@ While Scout runs, this board's USB port stops accepting writes. To flash:
 1. Hold **BOOT**, tap **RESET**, release **BOOT**. The screen goes blank in download mode.
 2. From `espsoup/build-waveshare`, run `python -m esptool --chip esp32c5 -p <port> --before no-reset --after watchdog-reset write-flash @flash_args`.
 
-[Build guide](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/build.md#waveshare-esp32-c5-lcd-147-experimental)
+[Build guide](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/build.md#waveshare-esp32-c5-lcd-147-experimental)
