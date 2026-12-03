@@ -10,6 +10,6 @@ Up to four recent reports show the broadcast ID when available, transport, recei
 
 ## Review or save activity
 
-The [Signal Log](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Signal-Log-and-CSV) records Remote ID activity grouped by transport. The on-screen RemoteID Check report list is where you read a received broadcast ID. The CSV export contains the log fields.
+The [Signal Log](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Signal-Log-and-CSV) records Remote ID activity grouped by transport. The on-screen RemoteID Check report list is where you read a received broadcast ID. The CSV export contains the log fields.
 
-A Bluetooth broadcaster was observed on the bench, and the CYD returned to analog reception after leaving this page. Host parser tests cover Beacon, NAN and Bluetooth message formats. [Validation and Limitations](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Validation-and-Limitations)
+A Bluetooth broadcaster was observed on the bench, and the CYD returned to analog reception after leaving this page. Host parser tests cover Beacon, NAN and Bluetooth message formats. [Validation and Limitations](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Validation-and-Limitations)
