@@ -9,7 +9,7 @@
 | Installer rejects the board | Check the board label, chip and flash size. The stock installer requires an unsecured, unencrypted download configuration. |
 | Touch is offset after rotating | Select **Calibrate touch** in Settings. Briefly hold each target and release before the next one. |
 
-[Installation and Recovery](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Installation-and-Recovery)
+[Installation and Recovery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery)
 
 ## Analog and digital reception
 
@@ -22,7 +22,7 @@
 | Digital signal has no brand label | Wideband RF gets a generic alert when the available evidence cannot confirm a supported timing family. Digital activity can include Wi-Fi. |
 | No Remote ID entry | Leave RemoteID Check open for several seconds. Verify that your test device is broadcasting normally over a supported transport. The radio alternates listening windows. |
 
-[Video Link Scanner](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Video-Link-Scanner) · [RemoteID Check](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/RemoteID-Check)
+[Video Link Scanner](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Video-Link-Scanner) · [RemoteID Check](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/RemoteID-Check)
 
 ## microSD and exports
 
@@ -36,4 +36,4 @@
 
 Record the board model, firmware version, screen or mode, selected frequency if applicable, and the steps that reproduce the issue. The read-only USB command `SCOUT?` reports status, scan time, sync, video row coverage and capture errors. `WALLPAPER?` reports the last wallpaper load result. Review logs for private data before attaching them. Share a short excerpt describing the issue and keep full-flash backups private.
 
-[Open a GitHub issue](https://github.com/VALE-SOLUTIONS/FPV-Scout/issues)
+[Open a GitHub issue](https://github.com/VALE-SOLUTIONS/SignalScout/issues)
