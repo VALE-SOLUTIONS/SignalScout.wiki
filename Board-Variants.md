@@ -1,12 +1,12 @@
-FPV Scout runs on five hardware setups. The **RockBase NM-CYD-C5** is the released board covered by the rest of this wiki (1.19.0). The others are **experimental**: they have no release or offline installer yet.
+SignalScout runs on five hardware setups. The **RockBase NM-CYD-C5** is the released board covered by the rest of this wiki (1.19.0). The others are **experimental**: they have no release or offline installer yet.
 
 | Variant | Hardware | Screen and input | Bands | Status |
 | --- | --- | --- | --- | --- |
-| [RockBase NM-CYD-C5](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/NM-CYD-C5) | ESP32-C5, 16 MB flash, 8 MB PSRAM | 2.8" 240 × 320, resistive touch | 2.4 + 5.8 GHz | Released (1.19.0) |
-| [Waveshare ESP32-C5-LCD-1.47](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-C5-LCD-1.47) | ESP32-C5HF4, 4 MB flash, no PSRAM | 1.47" 172 × 320, BOOT button + optional rotary encoder | 2.4 + 5.8 GHz | Experimental, `main` |
-| [Waveshare ESP32-S3-Touch-AMOLED-2.06 watch](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-S3-AMOLED-2.06) | ESP32-S3, 32 MB flash, 8 MB PSRAM | 2.06" 410 × 502 AMOLED, capacitive touch, voice warnings | 2.4 GHz (5.8 GHz with a paired C5 Mini) | Experimental, `main` |
+| [RockBase NM-CYD-C5](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/NM-CYD-C5) | ESP32-C5, 16 MB flash, 8 MB PSRAM | 2.8" 240 × 320, resistive touch | 2.4 + 5.8 GHz | Released (1.19.0) |
+| [Waveshare ESP32-C5-LCD-1.47](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-LCD-1.47) | ESP32-C5HF4, 4 MB flash, no PSRAM | 1.47" 172 × 320, BOOT button + optional rotary encoder | 2.4 + 5.8 GHz | Experimental, `main` |
+| [Waveshare ESP32-S3-Touch-AMOLED-2.06 watch](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-S3-AMOLED-2.06) | ESP32-S3, 32 MB flash, 8 MB PSRAM | 2.06" 410 × 502 AMOLED, capacitive touch, voice warnings | 2.4 GHz (5.8 GHz with a paired C5 Mini) | Experimental, `main` |
 | [S3-C5 dual board](#s3-c5-dual-board) | Waveshare ESP32-S3-Touch-LCD-1.69 + C5 Mini | 1.69" 240 × 280, capacitive touch | 2.4 GHz on the S3, 5.8 GHz on the C5 | Experimental, `main` |
-| [Headless C5 Mini](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Headless-C5-Mini) | NiceMCU ESP32-C5 Mini, 4 MB flash, no PSRAM | No screen: LED, buzzer, mouse-wheel encoder and click switch | 5.8 GHz | Experimental, `main` |
+| [Headless C5 Mini](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Headless-C5-Mini) | NiceMCU ESP32-C5 Mini, 4 MB flash, no PSRAM | No screen: LED, buzzer, mouse-wheel encoder and click switch | 5.8 GHz | Experimental, `main` |
 
 Features added on `main` since 1.19.0 that apply to the C5 boards are listed under [New on main for all boards](#new-on-main-for-all-boards).
 
@@ -20,9 +20,9 @@ Two boards working together: a **Waveshare ESP32-S3-Touch-LCD-1.69** runs the Sc
 - **Touch gestures:** swipe right = Back, swipe left on Spectrum = change band, swipe up/down in Signal Log = page.
 - **Sound packs:** Settings → **Geiger sound** (or Home → **Sound**) picks Classic, Cricket, Scritch, Warble or Ticking. Lower pitch means 2.4 GHz, higher pitch means 5.8 GHz.
 - **Not available:** SD wallpapers and export, wired composite output, 180° flip and the colour LED (the board has none of that hardware).
-- The [2.06 AMOLED watch](https://github.com/VALE-SOLUTIONS/FPV-Scout/wiki/Waveshare-S3-AMOLED-2.06) can take the S3's place with the same C5 Mini; its page has the wiring.
+- The [2.06 AMOLED watch](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-S3-AMOLED-2.06) can take the S3's place with the same C5 Mini; its page has the wiring.
 
-Video over the wireless link is a progressively rebuilt grayscale snapshot, not continuous video. Ready-built images are in [`firmware/s3-c5`](https://github.com/VALE-SOLUTIONS/FPV-Scout/tree/main/firmware/s3-c5). Full guide, build commands and USB diagnostics: [S3-C5 guide](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/s3-c5.md) · [Validation notes](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/s3-c5-validation.md)
+Video over the wireless link is a progressively rebuilt grayscale snapshot, not continuous video. Ready-built images are in [`firmware/s3-c5`](https://github.com/VALE-SOLUTIONS/SignalScout/tree/main/firmware/s3-c5). Full guide, build commands and USB diagnostics: [S3-C5 guide](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/s3-c5.md) · [Validation notes](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/s3-c5-validation.md)
 
 ## Updating the C5
 
@@ -40,10 +40,10 @@ One-time setup:
 3. Copy the C5 image onto the S3 or watch, and again whenever the C5 firmware changes:
 
 ```powershell
-python -m esptool --chip esp32s3 -p <port> write-flash 0x310000 <c5 build>\fpv_scout.bin
+python -m esptool --chip esp32s3 -p <port> write-flash 0x310000 <c5 build>\signal_scout.bin
 ```
 
-There is no automatic rollback: if a new C5 image misbehaves, reflash it over USB. [Full details](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/s3-c5.md#updating-the-c5-over-the-link)
+There is no automatic rollback: if a new C5 image misbehaves, reflash it over USB. [Full details](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/s3-c5.md#updating-the-c5-over-the-link)
 ## New on main for all boards
 
 ### Colour signal LED
