@@ -1,4 +1,4 @@
-A pocket FPV Scout with no screen. A **NiceMCU ESP32-C5 Mini** sweeps 5362–5945 MHz (the 5.8 GHz FPV band) and reports the strongest signal above the noise floor with its LED and a buzzer. A mouse-wheel encoder sets the alert threshold and a mouse click switch mutes. Receive-only: the radio never transmits.
+A pocket SignalScout with no screen. A **NiceMCU ESP32-C5 Mini** sweeps 5362–5945 MHz (the 5.8 GHz FPV band) and reports the strongest signal above the noise floor with its LED and a buzzer. A mouse-wheel encoder sets the alert threshold and a mouse click switch mutes. Receive-only: the radio never transmits.
 
 **Status: experimental, on `main`.** Bench-tested on USB power (2 December 2026): it boots and scans with the LED heartbeat, and the wheel ticks a 9 mm active buzzer. Not yet checked: alerts on a real 5.8 GHz transmitter, mute, the battery and the external WS2812 LEDs.
 
@@ -25,7 +25,7 @@ C5 Mini header, top to bottom. Left: IO0, IO1, IO2, IO3, IO4, RST, 3v3, GND, vin
 
 Power comes from the C5 Mini's USB-C. A GPIO pin can sink about 20–28 mA, enough for a small active buzzer. If the buzzer is weak or the board resets when it clicks, switch it with an N-MOSFET (AO3400) instead.
 
-A battery version (1S Li-ion through a protected TP4056 charger into vin, with a divider on IO4) is written up in the [repository guide](https://github.com/VALE-SOLUTIONS/FPV-Scout/blob/main/docs/headless-c5mini.md) but not yet tested.
+A battery version (1S Li-ion through a protected TP4056 charger into vin, with a divider on IO4) is written up in the [repository guide](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/headless-c5mini.md) but not yet tested.
 
 ## Controls
 
