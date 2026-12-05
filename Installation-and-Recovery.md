@@ -1,7 +1,7 @@
 ## Install from the browser
 
 1. Confirm the board label says **RockBase NM-CYD-C5**. This release expects 16 MB flash and 8 MB PSRAM.
-2. Download **SignalScout-Offline-Flasher.html** from Releases. Open the saved file in desktop Chrome or Edge. The firmware and flashing tools are bundled in the file. [Download installer](https://github.com/VALE-SOLUTIONS/SignalScout/releases/latest/download/SignalScout-Offline-Flasher.html)
+2. Choose an installer in desktop Chrome or Edge: open the [online installer](https://vale-solutions.github.io/SignalScout/) to load the firmware over the internet, or [download the offline installer](https://github.com/VALE-SOLUTIONS/SignalScout/releases/latest/download/SignalScout-Offline-Flasher.html) and open the saved file. The online installer verifies the hosted firmware before enabling installation; the offline file bundles firmware and flashing tools.
 3. Close serial monitors and other flashers. Connect the native ESP32 USB-C port with a data cable.
 4. Click **Connect board** and select the native USB serial device. The page attempts to enter the bootloader and checks the ESP32-C5, flash size and security state.
 5. Choose **Save 16 MB backup** to keep a verified copy of the current flash. Store it privately. The backup can contain settings and other private data. The microSD card and eFuses are outside the flash backup.

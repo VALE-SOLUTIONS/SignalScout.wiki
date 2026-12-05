@@ -24,4 +24,4 @@ Build timestamps and image metadata can differ between machines. For release ins
 
 Run `tools\test_rust.cmd` in an MSVC Developer Command Prompt with Cargo on PATH. The build guide lists the Python host tests for navigation, log persistence and wallpaper. The validation notes distinguish host tests, replay and physical hardware checks.
 
-The offline HTML builder verifies the pinned npm packages and firmware checksums before embedding them. Once the dependencies are present, it can regenerate the installer offline. [Installer build instructions](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.19.0/tools/offline-flasher/README.md) · [Validation and Limitations](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Validation-and-Limitations)
+The browser installer builder verifies the pinned npm packages and firmware checksums. It can generate the standalone offline HTML file or the hosted online page and firmware assets. [Installer build instructions](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/tools/offline-flasher/README.md) · [Validation and Limitations](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Validation-and-Limitations)
