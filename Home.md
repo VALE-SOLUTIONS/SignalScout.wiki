@@ -8,6 +8,10 @@ SignalScout is a standalone receiver for the **RockBase NM-CYD-C5**. The scannin
 
 This wiki covers **SignalScout 1.19.0**. The firmware-rendered screenshots use simulated signals. [Release notes](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.19.0)
 
+![SignalScout board lineup: released NM-CYD-C5 and four experimental setups](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/board-lineup.svg)
+
+Hardware overview; the board pages below describe the controls and limits of each setup.
+
 ## Set up your board
 
 - [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants) compares every supported board, with pages for the [NM-CYD-C5](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/NM-CYD-C5), the [Waveshare C5 LCD 1.47](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-LCD-1.47) the [Waveshare S3 AMOLED 2.06 watch](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-S3-AMOLED-2.06) and the screenless [Headless C5 Mini](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Headless-C5-Mini). It also covers the S3-C5 dual board and the colour LED, sound and flip options added on `main` since 1.19.0.

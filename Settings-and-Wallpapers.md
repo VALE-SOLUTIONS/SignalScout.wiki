@@ -28,4 +28,8 @@ Tap **Signal Calibration** to select and save a bench reference. Analog Video, D
 
 The root files `wallpaper.png` and `wallpaper.gif` are fallback choices when there are no eligible images in the folder. PNG takes priority there. The wallpaper uses a centered crop. Use 240 × 320 artwork for portrait or 320 × 240 for landscape to fit that orientation. Animated GIFs loop.
 
+![Example microSD wallpaper folder and numbered Signal Log CSV files on the NM-CYD-C5](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/sd-card-files.svg)
+
+Example card layout. Wallpapers are input files; numbered CSV archives are created by Signal Log.
+
 For an SD mount error, reseat the card and check the filesystem. If the card mounts but an image fails, try a small PNG in `/wallpapers` and select it again. Over the USB console, `WALLPAPER?` reports status and `WALLPAPER RELOAD` retries loading from the main menu or Settings. [Troubleshooting](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Troubleshooting)

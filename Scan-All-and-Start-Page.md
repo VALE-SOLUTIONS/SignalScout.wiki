@@ -1,5 +1,9 @@
 These steps are for the **SignalScout 1.19.0**. The screenshots come from the firmware renderer. The example signals and video are simulated.
 
+![Menu navigation map for analog, digital, control link and Remote ID result cards](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/screen-map.svg)
+
+The two video result cards lead to the same Video Link Scanner.
+
 ## 1. Open the Main Menu
 
 SignalScout opens the scanning main menu by default. If you previously chose a different start page, tap **Back** to get here. The four cards show scanner results. **Spectrum**, **Settings**, **Signal Log** and **Composite** open the other pages.

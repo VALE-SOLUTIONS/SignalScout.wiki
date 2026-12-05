@@ -1,3 +1,7 @@
+![Illustrative spectrum peak and waterfall history, with newer rows at the top](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/read-the-graphs.svg)
+
+Diagram with illustrative data. Frequency runs horizontally; waterfall history runs downward. A peak alone does not identify a transmitter.
+
 ## Graph in Video Link Scanner
 
 Tap the graph above the picture to switch between **Sweep** and **Waterfall**. The receiver keeps its current tune and video view. The sweep trace shows the last completed band pass. The waterfall adds a newest row at the top for each completed pass.

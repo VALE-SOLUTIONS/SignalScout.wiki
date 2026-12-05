@@ -8,6 +8,10 @@
 6. Choose **Install SignalScout**. Leave the board connected through write and verification.
 7. Press **RESET** after the page reports success. Complete touch calibration if prompted. The board opens Video Link Scanner in Auto.
 
+![NM-CYD-C5 installation workflow with backup before flashing and verification before reset](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/first-boot.svg)
+
+The normal installation sequence. The recovery steps below enter the bootloader manually.
+
 ## Enter download mode manually
 
 1. Hold **BOOT**.

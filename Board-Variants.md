@@ -1,5 +1,9 @@
 SignalScout runs on five hardware setups. The **RockBase NM-CYD-C5** is the released board covered by the rest of this wiki (1.19.0). The others are **experimental**: they have no release or offline installer yet.
 
+![Five SignalScout hardware setups with release status, display controls and supported bands](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/board-lineup.svg)
+
+Conceptual silhouettes, not to scale. The S3 variants use a separate C5 for 5.8 GHz.
+
 | Variant | Hardware | Screen and input | Bands | Status |
 | --- | --- | --- | --- | --- |
 | [RockBase NM-CYD-C5](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/NM-CYD-C5) | ESP32-C5, 16 MB flash, 8 MB PSRAM | 2.8" 240 × 320, resistive touch | 2.4 + 5.8 GHz | Released (1.19.0) |
@@ -58,6 +62,10 @@ When the LED is on and Scout has a signal, the RGB LED shows what it is:
 | Blue | Remote ID |
 
 The LED flashes at random intervals like a Geiger counter: around 1 flash per second for a weak signal, up to about 30 for a strong one. On a scanner page it shows that page's signal type; elsewhere it shows the strongest threat in the order analog, digital, control, Remote ID. Strength is relative spectral contrast, not calibrated dBm.
+
+![Colour LED key: yellow analog, orange digital, green control, blue Remote ID; flash density rises with strength](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/colour-led.svg)
+
+Colour LED behavior on `main` for supported C5 boards. The headless Mini has its own alert scheme.
 
 ### Sound, LED and screen settings
 

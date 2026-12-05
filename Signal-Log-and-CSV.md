@@ -15,6 +15,10 @@ The active log survives restarts and holds 32 entries. When it fills, existing e
 3. Find the numbered file at the root of the card, for example `SC000001.CSV`. Later exports use an available number.
 4. After Scout writes and verifies the archive, it clears the active log. If the export fails, your entries remain available for retry.
 
+![Signal Log export saves a numbered CSV at the card root and clears active entries only after verification](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/sd-card-files.svg)
+
+The archive is written and verified before the active log is cleared. Wallpaper files are managed separately.
+
 | CSV fields | What they describe |
 | --- | --- |
 | Signal, Band, MHz | Detected class, band and estimated or tuned frequency when available. |

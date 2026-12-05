@@ -8,12 +8,20 @@
 
 Get the latest offline HTML, open it from disk and choose **Connect board**. Save the verified backup if you may want to restore the factory image. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery)
 
+![Six setup steps: check board, open installer, connect USB, back up, install and verify, reset and calibrate](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/first-boot.svg)
+
+Setup overview for the released NM-CYD-C5. Follow the installation guide for the full procedure.
+
 ## First boot
 
 1. After the installer verifies the write, press **RESET** with **BOOT** released.
 2. If you see calibration crosses, tap and briefly hold the center of each one. Release before the next target.
 3. The board opens the scanning **Main Menu** by default and cycles through video, control links and Remote ID.
 4. Tap **Analog Video** to open Video Link Scanner, or tap **Settings** to select a startup page, orientation or wallpaper. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page)
+
+![Main Menu result cards and their destination scanner screens, plus tool shortcuts](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/screen-map.svg)
+
+Use the menu to move between scanners and tools. Other boards may use buttons or gestures.
 
 | Screen | What it does |
 | --- | --- |

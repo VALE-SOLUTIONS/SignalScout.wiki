@@ -47,6 +47,10 @@ Wire a standard quadrature encoder with a push switch: **A → IO15**, **B → I
 
 The onboard RGB LED shows the signal type: yellow analog, orange digital, green control link, blue Remote ID. It flashes faster for stronger signals, Geiger-counter style. See [Board Variants → Colour signal LED](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#colour-signal-led).
 
+![Waveshare C5 colour LED signal key and relative flash-rate guide](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/colour-led.svg)
+
+The colour identifies the detected class; flash rate follows relative signal strength.
+
 ## Limits
 
 - Without PSRAM there is no scan-page waterfall, and fullscreen video shows no picture.
