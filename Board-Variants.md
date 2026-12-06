@@ -1,13 +1,13 @@
-SignalScout targets **ESP32-C5 boards only**. There are four C5 variants. The **RockBase NM-CYD-C5** is the released board (1.19.0); the other three use experimental firmware packages. Both the online and offline installers include all four board selections.
+SignalScout targets **ESP32-C5 boards only**. There are four C5 variants. The **RockBase NM-CYD-C5** is the released board (1.19.0); both Waveshare display builds are tested on hardware, and the headless Mini remains experimental pending testing. Both the online and offline installers include all four board selections.
 
 | C5 variant | Memory | Screen and controls | Bands | Installation |
 | --- | --- | --- | --- | --- |
 | [RockBase NM-CYD-C5](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/NM-CYD-C5) | 16 MB flash, 8 MB PSRAM | 2.8" 240 × 320, resistive touch | 2.4 + 5.8 GHz | Released 1.19.0; online or offline installer |
-| [Waveshare ESP32-C5-Touch-LCD-1.69](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-Touch-LCD-1.69) | 16 MB flash, 8 MB PSRAM | 1.69" 240 × 280, capacitive touch, speaker, PWR key, LiPo gauge | 2.4 + 5.8 GHz | Experimental; select this board in either installer |
-| [Waveshare ESP32-C5-LCD-1.47](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-LCD-1.47) | 4 MB flash, no PSRAM | 1.47" 172 × 320, BOOT button or optional encoder | 2.4 + 5.8 GHz | Experimental; select this board in either installer |
+| [Waveshare ESP32-C5-Touch-LCD-1.69](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-Touch-LCD-1.69) | 16 MB flash, 8 MB PSRAM | 1.69" 240 × 280, capacitive touch, speaker, PWR key, LiPo gauge | 2.4 + 5.8 GHz | Tested; select this board in either installer |
+| [Waveshare ESP32-C5-LCD-1.47](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-LCD-1.47) | 4 MB flash, no PSRAM | 1.47" 172 × 320, BOOT button or optional encoder | 2.4 + 5.8 GHz | Tested; select this board in either installer |
 | [Headless C5 Mini](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Headless-C5-Mini) | 4 MB flash, no PSRAM | No screen; LED, buzzer, wheel and click switch | 5.8 GHz | Experimental; select Headless C5 Mini in either installer |
 
-**Select your exact board model before connecting.** The [online installer](https://vale-solutions.github.io/SignalScout/) downloads that board’s verified package; its [offline download](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html) bundles all four. The selector updates the flash size, backup size, image offsets and download-mode instructions. Matching chip or flash size alone cannot identify the display or pinout. The experimental packages have build and browser checks, but have not been freshly flashed to every board as part of this installer update.
+**Select your exact board model before connecting.** The [online installer](https://vale-solutions.github.io/SignalScout/) downloads that board’s verified package; its [offline download](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html) bundles all four. The selector updates the flash size, backup size, image offsets and download-mode instructions. Matching chip or flash size alone cannot identify the display or pinout. The user confirmed both Waveshare display builds work on hardware on 5 December 2026. The headless Mini is on standby for testing and remains experimental.
 
 ## Released NM-CYD-C5 interface
 

@@ -1,4 +1,4 @@
-The **RockBase NM-CYD-C5** is the reference board for SignalScout and the only one with released firmware (1.19.0). Both universal browser installers now offer all four C5 board selections; the other packages remain experimental. The rest of this wiki describes it unless a page says otherwise. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
+The **RockBase NM-CYD-C5** is the reference board for SignalScout and the only one with released firmware (1.19.0). Both universal browser installers now offer all four C5 board selections; both Waveshare display builds are tested, and the headless Mini remains experimental pending testing. The rest of this wiki describes it unless a page says otherwise. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
 
 ## Hardware
 

@@ -1,6 +1,6 @@
 # SignalScout Wiki
 
-SignalScout is a receive-only scanner for **ESP32-C5 boards**. Both browser installers let you select any of the four C5 variants and load its matching firmware. The **RockBase NM-CYD-C5** uses its released image; the other three packages remain experimental. The scanning main menu checks analog video, digital video, control links and Remote ID. Tap a result to open its dedicated scanner, or choose a shortcut for settings and bench tools.
+SignalScout is a receive-only scanner for **ESP32-C5 boards**. Both browser installers let you select any of the four C5 variants and load its matching firmware. The **RockBase NM-CYD-C5** uses its released image; both Waveshare display builds are tested, while the headless Mini remains experimental pending testing. The scanning main menu checks analog video, digital video, control links and Remote ID. Tap a result to open its dedicated scanner, or choose a shortcut for settings and bench tools.
 
 [Install SignalScout](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery) · [Online installer](https://vale-solutions.github.io/SignalScout/) · [Download the offline installer](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html) · [See all features](https://github.com/VALE-SOLUTIONS/SignalScout#features)
 

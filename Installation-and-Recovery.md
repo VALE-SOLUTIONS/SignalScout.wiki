@@ -1,6 +1,6 @@
 ## Install from the browser
 
-1. Check the exact C5 model printed on your board. Both installers offer NM-CYD-C5, Waveshare C5 Touch LCD 1.69, Waveshare C5 LCD 1.47 and Headless C5 Mini. The latter three packages are experimental.
+1. Check the exact C5 model printed on your board. Both installers offer NM-CYD-C5, Waveshare C5 Touch LCD 1.69, Waveshare C5 LCD 1.47 and Headless C5 Mini. Both Waveshare display builds are tested; the headless Mini remains experimental pending testing.
 2. Choose an installer in desktop Chrome or Edge: open the [online installer](https://vale-solutions.github.io/SignalScout/) to load the firmware over the internet, or [download the offline installer](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html) and open the saved file. The online installer verifies the hosted firmware before enabling installation; the offline file bundles firmware and flashing tools.
 3. Choose your exact **Board model** in the installer. Close serial monitors and other flashers, then connect USB with a data cable. The selected package is checked before connection is enabled.
 4. Follow the connection instructions for the selected board. For LCD 1.47 and Headless C5 Mini, hold BOOT, tap RESET and release BOOT before connecting. Click **Connect board** and select its serial port. The installer checks ESP32-C5, the selected 4 or 16 MB flash size, and security state. Board selection stays locked while connected.

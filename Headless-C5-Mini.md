@@ -1,6 +1,6 @@
 A pocket SignalScout with no screen. A **NiceMCU ESP32-C5 Mini** sweeps 5362–5945 MHz (the 5.8 GHz FPV band) and reports the strongest signal above the noise floor with its LED and a buzzer. A mouse-wheel encoder sets the alert threshold and a mouse click switch mutes. Receive-only: the radio never transmits.
 
-**Status: experimental, on `main`.** Bench-tested on USB power (2 December 2026): it boots and scans with the LED heartbeat, and the wheel ticks a 9 mm active buzzer. Not yet checked: alerts on a real 5.8 GHz transmitter, mute, the battery and the external WS2812 LEDs.
+**Status: experimental, on `main`; on standby pending hardware testing.** Bench-tested on USB power (2 December 2026): it boots and scans with the LED heartbeat, and the wheel ticks a 9 mm active buzzer. Not yet checked: alerts on a real 5.8 GHz transmitter, mute, the battery and the external WS2812 LEDs.
 
 ## Parts
 

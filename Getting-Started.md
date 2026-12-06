@@ -1,6 +1,6 @@
 ## What you need
 
-- A **RockBase NM-CYD-C5** with an ESP32-C5, **16 MB flash** and **8 MB PSRAM**. Match the model printed on the board before flashing. The installer checks the chip and flash size over USB. Experimental builds for other boards are on [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
+- A **RockBase NM-CYD-C5** with an ESP32-C5, **16 MB flash** and **8 MB PSRAM**. Match the model printed on the board before flashing. The installer checks the chip and flash size over USB. Builds and testing status for other C5 boards are on [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
 - A data-capable USB-C cable connected to the **native ESP32 USB-C port**.
 - Desktop Chrome or Edge for the offline browser installer.
 - An optional FAT32 or exFAT microSD card for wallpapers and Signal Log exports.
