@@ -20,6 +20,8 @@ source reference is `4e7736698b999d5f7c0f8f48bd6df47bd7cf8115`.
 
 Current `main` uses [`firmware-src/`](https://github.com/VALE-SOLUTIONS/SignalScout/tree/main/firmware-src) for the editable firmware source. [`firmware/`](https://github.com/VALE-SOLUTIONS/SignalScout/tree/main/firmware) contains prebuilt downloads. Use the [current main build guide](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/build.md) when building the latest checkout. The pinned v1.21.0 source above retains `espsoup/`; its build guide and screenshot provenance correctly keep that historical path.
 
+When updating an older checkout, choose a fresh build directory so CMake does not reuse its cached `espsoup/` source path. Copy your saved SDK configuration into the new build directory if needed.
+
 ## Check the outputs
 
 Display-board builds produce `signal_scout.bin`, `bootloader/bootloader.bin` and
