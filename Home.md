@@ -2,7 +2,7 @@
 
 SignalScout is a receive-only scanner for **ESP32-C5 boards**. Both browser installers let you select any of the four C5 variants and load its matching firmware. The CYD and both Waveshare display builds use firmware **1.21.0** from the stable personal-build baseline (user-reported). Headless is **1.21.0-headless** and remains experimental, with hardware testing on standby. The scanning main menu checks analog video, digital video, control links and Remote ID. Tap a result to open its dedicated scanner, or choose a shortcut for settings and bench tools.
 
-[Install SignalScout](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery) 
+
 
 [Online installer](https://vale-solutions.github.io/SignalScout/) 
 
@@ -41,5 +41,6 @@ The universal **firmware and installer release is v1.21.0**. All four packages w
 - [Validation and Limitations](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Validation-and-Limitations) explains what the bench and host tests established.
 - [Roadmap](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Roadmap) tracks remaining C5 power, display and hardware-validation work.
 - [Credits and License](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Credits-and-License) covers the upstream projects and distribution terms.
+- [Install SignalScout](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery) 
 
 SignalScout is the current project name. Versioned screenshots, tagged source and unchanged release firmware can retain the former branding. Current source builds use `signal_scout.bin`; historical tags retain their original filenames. [Branding and compatibility](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/branding.md).
