@@ -1,4 +1,4 @@
-The **RockBase NM-CYD-C5** is the reference board for SignalScout and the only one with released firmware (1.19.0). Both universal browser installers now offer all four C5 board selections; both Waveshare display builds are tested, and the headless Mini remains experimental pending testing. The rest of this wiki describes it unless a page says otherwise. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
+The **RockBase NM-CYD-C5** is the reference board for SignalScout and now runs firmware **1.21.0** from the latest personal-build baseline, without embedded custom wallpaper. Both universal browser installers now offer all four C5 board selections; all display builds are Stable (user-reported), while headless remains experimental. The rest of this wiki describes it unless a page says otherwise. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
 
 ## Hardware
 
@@ -6,7 +6,7 @@ The **RockBase NM-CYD-C5** is the reference board for SignalScout and the only o
 | --- | --- |
 | Module | ESP32-C5-WROOM-1-N16R8, dual-band 2.4 / 5 GHz radio |
 | Memory | 16 MB flash, 8 MB PSRAM |
-| Display | 2.8" 240 Ã— 320 ST7789 IPS SPI LCD, portrait or landscape |
+| Display | 2.8" 240 × 320 ST7789 IPS SPI LCD, portrait or landscape |
 | Touch | XPT2046 resistive, calibrated per orientation |
 | LED | WS2812 RGB on GPIO27 |
 | Sound | Speaker on GPIO26 |
@@ -31,14 +31,14 @@ The **RockBase NM-CYD-C5** is the reference board for SignalScout and the only o
 
 Everything in this wiki works on this board: the scanning [Main Menu](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page), [Video Link Scanner](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Video-Link-Scanner) with fullscreen video, the [Spectrum and Waterfall](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Spectrum-and-Waterfall) pages, [Control Links](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Control-Link-Scanner), [Remote ID](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/RemoteID-Check), the [Signal Log](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Signal-Log-and-CSV) with microSD export, [wallpapers](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Settings-and-Wallpapers), [Signal Calibration](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Signal-Calibration) and the [Composite Bench](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Composite-Bench).
 
-Builds from `main` (not yet released) add:
+Version 1.21.0 includes:
 
 - The **colour signal LED**: yellow analog, orange digital, green control link, blue Remote ID, flashing faster for stronger signals.
 - **LED On / Off** and **Sound On / Off** in Settings. Sound clicks the speaker with each LED flash.
-- **Portrait / Landscape** plus a **Flip** button for 180Â° rotation; touch follows.
+- **Portrait / Landscape** plus a **Flip** button for 180° rotation; touch follows.
 - A faster analog waterfall on the scan page.
 
-Details: [Board Variants â†’ New on main](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#new-on-main-for-c5-boards).
+Details: [Board Variants → Current firmware features](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#current-c5-firmware-features).
 
 ## Install and build
 

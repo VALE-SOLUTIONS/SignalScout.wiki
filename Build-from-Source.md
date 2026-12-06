@@ -1,32 +1,38 @@
-## Use the release source
+## Use the current release source
 
-The universal installer is versioned separately as **v1.20.1**. Its tagged
-[builder source](https://github.com/VALE-SOLUTIONS/SignalScout/tree/v1.20.1/tools/offline-flasher)
-packages the existing working firmware without changing its version or bytes.
-The firmware build instructions below describe the historical 1.19.0 CYD release.
+Firmware and universal installer **1.21.0** use the current personal-build feature
+baseline without embedded custom wallpaper. Check out [v1.21.0](https://github.com/VALE-SOLUTIONS/SignalScout/tree/v1.21.0)
+and follow its [build guide](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.21.0/docs/build.md).
 
-Start with the **v1.19.0** tag for the firmware currently documented in this wiki. The application source is under `espsoup/`. The shipped RockBase configuration is `firmware/sdkconfig.scout`.
-
-| Input | Release version |
+| Tool | Version |
 | --- | --- |
-| ESP-IDF | 6.0.2 at `7101770dc6db2667b3c477cc31365dd1acd6db4e`, including its recursive submodules. |
-| RISC-V GCC | Espressif `esp-15.2.0_20251204`. |
-| Rust | 1.100.0 with target `riscv32imac-unknown-none-elf`. |
-| Target | `esp32c5` with the NM-CYD-C5 defaults and video probe disabled. |
+| ESP-IDF | 6.0.2 at `7101770dc6db2667b3c477cc31365dd1acd6db4e` |
+| RISC-V GCC | Espressif `esp-15.2.0_20251204` |
+| Rust | 1.100.0, target `riscv32imac-unknown-none-elf` |
+| Device target | ESP32-C5 |
 
-Activate the ESP-IDF shell with the C5 tools and Cargo on PATH. The pinned build guide includes the complete PowerShell command and the config-copy step. CMake builds the Rust core offline using the committed lockfile. [Tagged source](https://github.com/VALE-SOLUTIONS/SignalScout/tree/v1.17.0) · [Build command](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.19.0/docs/build.md)
+Each [firmware package](https://github.com/VALE-SOLUTIONS/SignalScout/tree/v1.21.0/firmware)
+records its exact source reference, SDK configuration and binary checksums.
+Use the package's own configuration when reproducing it. The current firmware
+source reference is `4e7736698b999d5f7c0f8f48bd6df47bd7cf8115`.
 
 ## Check the outputs
 
-- `signal_scout.bin` is the factory application.
-- `bootloader/bootloader.bin` is the C5 bootloader.
-- `partition_table/partition-table.bin` defines the standalone layout.
-- Generated `flasher_args.json` records the write settings and addresses.
+Display-board builds produce `signal_scout.bin`, `bootloader/bootloader.bin` and
+`partition_table/partition-table.bin`. Headless also produces
+`ota_data_initial.bin`. Use that build's `flasher_args.json`; never substitute
+another board's app or layout.
 
-Build timestamps and image metadata can differ between machines. For release installation, use the published image checksums or the verified offline installer. [Flash layout and checksums](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.19.0/firmware/README.md)
+The release packages contain no embedded private image files. Optional SD
+wallpapers remain available. Build timestamps can change binary hashes; use the
+published checksums to identify the exact distributed image.
 
-## Run tests and rebuild the installer
+## Release and installer checks
 
-Run `tools\test_rust.cmd` in an MSVC Developer Command Prompt with Cargo on PATH. The build guide lists the Python host tests for navigation, log persistence and wallpaper. The validation notes distinguish host tests, replay and physical hardware checks.
+The [installer guide](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.21.0/tools/offline-flasher/README.md)
+explains the guarded publishing workflow, online/offline browser suite,
+deployment-permission preflight and post-deployment download verification.
+Keep historical release downloads intact and publish new versions for updates.
 
-The browser installer builder verifies the pinned npm packages and firmware checksums. It can generate the standalone offline HTML file or the hosted online page and firmware assets. [Installer build instructions](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/tools/offline-flasher/README.md) · [Validation and Limitations](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Validation-and-Limitations)
+The user requested Stable (user-reported) labels for the personal-build line.
+CI success does not assert a new hardware RF test. Headless remains experimental.

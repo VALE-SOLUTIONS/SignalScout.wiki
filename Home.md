@@ -1,12 +1,12 @@
 # SignalScout Wiki
 
-SignalScout is a receive-only scanner for **ESP32-C5 boards**. Both browser installers let you select any of the four C5 variants and load its matching firmware. The **RockBase NM-CYD-C5** uses its released image; both Waveshare display builds are tested, while the headless Mini remains experimental pending testing. The scanning main menu checks analog video, digital video, control links and Remote ID. Tap a result to open its dedicated scanner, or choose a shortcut for settings and bench tools.
+SignalScout is a receive-only scanner for **ESP32-C5 boards**. Both browser installers let you select any of the four C5 variants and load its matching firmware. The CYD and both Waveshare display builds use firmware **1.21.0** from the stable personal-build baseline (user-reported). Headless is **1.21.0-headless** and remains experimental, with hardware testing on standby. The scanning main menu checks analog video, digital video, control links and Remote ID. Tap a result to open its dedicated scanner, or choose a shortcut for settings and bench tools.
 
 [Install SignalScout](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery) · [Online installer](https://vale-solutions.github.io/SignalScout/) · [Download the offline installer](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html) · [See all features](https://github.com/VALE-SOLUTIONS/SignalScout#features)
 
 ![Portrait main menu](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-menu.png)
 
-The universal **installer release is v1.20.1**. Each board retains its actual firmware version; the screenshots here show the 1.19.0 firmware UI with simulated signals. [Installer release notes and checksums](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.20.1) · [Historical firmware release](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.19.0)
+The universal **firmware and installer release is v1.21.0**. All four packages were rebuilt from the latest personal-build feature code without embedded custom wallpaper. Versioned 1.19.0 screenshots remain historical UI examples with simulated signals; use the [current controls guide](https://github.com/VALE-SOLUTIONS/SignalScout#how-to-use-it) for the current layout. [Installer release notes and checksums](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.21.0) · [Historical firmware release](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.19.0)
 
 ## Set up your board
 

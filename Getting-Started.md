@@ -17,7 +17,7 @@ Screenshot of the actual offline installer before a board is connected.
 1. After the installer verifies the write, press **RESET** with **BOOT** released.
 2. If you see calibration crosses, tap and briefly hold the center of each one. Release before the next target.
 3. The board opens the scanning **Main Menu** by default and cycles through video, control links and Remote ID.
-4. Tap **Analog Video** to open Video Link Scanner, or tap **Settings** to select a startup page, orientation or wallpaper. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page)
+4. Tap **Analog Video** to open Video Link Scanner, or tap **Settings → Display** to select a startup page, orientation or wallpaper. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page)
 
 ![Released NM-CYD-C5 main menu with scanner and settings shortcuts](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-menu.png)
 

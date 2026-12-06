@@ -1,4 +1,4 @@
-**Tested on hardware (user confirmed, 5 December 2026), on `main`.** SignalScout runs directly on the **Waveshare ESP32-C5-Touch-LCD-1.69**. It uses one ESP32-C5 for the UI and both RF bands. [Compare C5 variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
+**Firmware 1.21.0 — stable personal-build baseline (user-reported).** SignalScout runs directly on the **Waveshare ESP32-C5-Touch-LCD-1.69**. It uses one ESP32-C5 for the UI and both RF bands. [Compare C5 variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
 
 ## Hardware
 
@@ -23,7 +23,7 @@
 
 ## Build and install
 
-Open the [online installer](https://vale-solutions.github.io/SignalScout/) or [download the offline installer](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html), then choose **Waveshare ESP32-C5-Touch-LCD-1.69** in **Board model**. Its tested board-specific firmware is included. Both flashers verify the 16 MB flash size; choosing the exact board is still necessary because the NM-CYD-C5 uses different display hardware.
+Open the [online installer](https://vale-solutions.github.io/SignalScout/) or [download the offline installer](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html), then choose **Waveshare ESP32-C5-Touch-LCD-1.69** in **Board model**. Its matching 1.21.0 firmware is included, without embedded custom wallpaper. Both flashers verify the 16 MB flash size; choosing the exact board is still necessary because the NM-CYD-C5 uses different display hardware.
 
 To compile your own firmware:
 
@@ -34,7 +34,7 @@ $defaults = 'sdkconfig.defaults;sdkconfig.defaults.esp32c5;sdkconfig.defaults.cy
 idf.py -C espsoup -B build-ws169 -DIDF_TARGET=esp32c5 "-DSDKCONFIG=build-ws169/sdkconfig" "-DSDKCONFIG_DEFAULTS=$defaults" -DSCOUT_VIDEO_PROBE=OFF build
 ```
 
-Flash the images using the offsets in that build's `flash_args`; use the board-specific build, not a different board's prebuilt image. [Build instructions](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/build.md#waveshare-esp32-c5-touch-lcd-169-tested).
+Flash the images using the offsets in that build's `flash_args`; use the board-specific build, not a different board's prebuilt image. [Build instructions](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/build.md#waveshare-esp32-c5-touch-lcd-169-stable-personal-build-baseline).
 
 ## Limits
 

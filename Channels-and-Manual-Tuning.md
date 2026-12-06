@@ -25,4 +25,4 @@ Firmware-rendered 1.19.0 screen with simulated signals; this is a UI example, no
 
 **F8 and R7** share 5880 MHz. Nearby presets can also decode the same analog signal. The Auto sweep checks the listed centers. Enter the exact frequency shown by your bench source when comparing picture quality.
 
-[Video Link Scanner](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Video-Link-Scanner) · [Preset table in source](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.19.0/espsoup/main/families/c5_c6_c61/cyd_ui.h#L22-L29)
+[Video Link Scanner](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Video-Link-Scanner) · [Preset table in source](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.21.0/espsoup/main/families/c5_c6_c61/cyd_ui.h#L22-L29)

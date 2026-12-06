@@ -1,4 +1,4 @@
-**Tested on hardware (user confirmed, 5 December 2026).** SignalScout runs on the Waveshare ESP32-C5-LCD-1.47 from the `main` branch. Its tested board-specific package is included in the [online installer](https://vale-solutions.github.io/SignalScout/) and [offline download](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html); choose **Waveshare ESP32-C5-LCD-1.47** before connecting. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
+**Firmware 1.21.0 — stable personal-build baseline (user-reported).** SignalScout runs on the Waveshare ESP32-C5-LCD-1.47 from the `main` branch. Its matching 1.21.0 package without embedded custom wallpaper is included in the [online installer](https://vale-solutions.github.io/SignalScout/) and [offline download](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html); choose **Waveshare ESP32-C5-LCD-1.47** before connecting. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
 
 ## Hardware
 
@@ -68,4 +68,4 @@ While Scout runs, this board's USB port stops accepting writes. To flash:
 1. Hold **BOOT**, tap **RESET**, release **BOOT**. The screen goes blank in download mode.
 2. From `espsoup/build-waveshare`, run `python -m esptool --chip esp32c5 -p <port> --before no-reset --after watchdog-reset write-flash @flash_args`.
 
-[Build guide](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/build.md#waveshare-esp32-c5-lcd-147-tested)
+[Build guide](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/build.md#waveshare-esp32-c5-lcd-147-stable-personal-build-baseline)

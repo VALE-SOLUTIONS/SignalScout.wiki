@@ -1,3 +1,12 @@
+## What was checked for v1.21.0
+
+- All four C5 board firmware packages compiled from the current personal-build feature baseline.
+- Embedded custom wallpaper was excluded from every package.
+- The connected CYD and C5 Touch LCD 1.69 were backed up, flashed, independently write-verified, and boot-checked as 1.21.0 ready with wallpaper Off.
+- Display builds are Stable (user-reported), per the user's instruction. New exact RF/audio/touch checks remain separate from that designation.
+- Release checks cover the four-board online/offline installer, package integrity, deployment preflight and live download verification.
+- The headless Mini remains experimental; its hardware testing is on standby.
+
 ## What was checked for v1.19.0
 
 - The release application matches the app write-verified on the RockBase CYD byte for byte.

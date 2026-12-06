@@ -35,4 +35,4 @@ Firmware-rendered 1.19.0 screen with simulated signals; this is a UI example, no
 
 **Digital signal** is an unconfirmed wideband RF alert. It can include Wi-Fi or other transmitters. **Likely DJI O4** and **Likely Avatar** are experimental timing matches. A **Medium confidence** label means timing evidence repeated, and is qualitative. Digital checks cover part of the 5.8 GHz scan and display activity and estimated frequency. Confirmed analog video takes priority. The current release displays analog pictures and uses digital detections for alerts.
 
-[Digital alert coverage](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.19.0/docs/scanner.md#digital-rf-alerts-in-1129) · [Validation and Limitations](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Validation-and-Limitations)
+[Digital alert coverage](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.21.0/docs/scanner.md#digital-rf-alerts-in-1129) · [Validation and Limitations](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Validation-and-Limitations)
