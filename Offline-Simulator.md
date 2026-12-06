@@ -1,14 +1,14 @@
 # Offline Simulator
 
-[Open the online simulator](https://vale-solutions.github.io/SignalScout/simulator/) in Chrome or Edge, or choose its **Download for offline use** button and open the saved HTML. You can also [download the offline simulator directly](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Simulator.html).
+[Open the online simulator](https://vale-solutions.github.io/SignalScout/simulator/) in Chrome or Edge, or choose its **Download for offline use** button and open the saved HTML. You can also [download the offline simulator directly](https://vale-solutions.github.io/SignalScout/SignalScout-1.21.0-Offline-Simulator.html).
 
-Both versions use the same interactive demo, with no board, installation or network connection needed after downloading. The simulator models the **1.19.0 interface**, while the current firmware is **1.21.0**; use the [1.21 gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery) for the current display layout.
+Both versions use the same interactive demo, with no board, installation or network connection needed after downloading. The simulator now models the **1.21.0 interface and controls**. Choose the CYD, Waveshare 1.69 or Waveshare 1.47 display profile. The [firmware gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery) contains separate captures from the actual C renderer.
 
 ![Actual online simulator with the offline-download option](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/online-simulator.png)
 
 ![Actual browser screenshot of the offline simulator with the CYD screen and bench-signal controls](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/offline-simulator.png)
 
-Actual browser screenshot of the 1.19.0 simulator. All signals and measurements on this page are demo data.
+Actual browser screenshot of the 1.21.0 simulator. All signals and measurements on this page are demo data.
 
 ## Try a video scan
 
@@ -18,11 +18,27 @@ Actual browser screenshot of the 1.19.0 simulator. All signals and measurements 
 
 ## Explore the other screens
 
-- Enable **Digital Video**, **Control Links** or **Remote ID** in **Bench signals**. Each detected main-menu result appears in bold green with simulated RSSI in dBm and LQ. The digital and Remote ID LQ values illustrate detection consistency for the demo.
-- Open **Settings → Signal Calibration**. For a video or control reference, turn off its demo source before taking the baseline. Turn it on for the signal check. The Remote ID tool uses **Listen** and **Use results**.
+- Enable **Digital Video**, **Control Links** or **Remote ID** in **Bench signals**. Main-menu cards use the signal colours and retain recent demo results. Scanner readings and confidence are illustrative.
+- Open **Settings → Calibration**. For a video or control reference, turn off its demo source before taking the baseline. Turn it on for the signal check. The Remote ID tool uses **Listen** and **Use results**.
 - Open **Signal Log** to inspect detection details or download a CSV to your computer. On browsers that allow local storage for offline files, settings, calibration references and log entries survive reload.
-- To check the startup setting, choose **Settings → Start page**, then click **Restart simulated CYD**.
+- To check the startup setting, choose **Settings → Display → Start page**, then click **Restart simulated CYD**.
 
 The simulator illustrates the controls and detection states. Use a real CYD to measure RF performance, video reception or bootloader behavior. [Scanner guide](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page) · [SignalScout source](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/tools/offline-simulator/SignalScout-Offline-Simulator.html)
 
-The [online installer](https://vale-solutions.github.io/SignalScout/) also offers its matching [offline installer download](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html). Both browser tools keep an offline-use option on their online page.
+The [online installer](https://vale-solutions.github.io/SignalScout/) also offers its matching [offline installer download](https://vale-solutions.github.io/SignalScout/SignalScout-1.21.0-Offline-Flasher.html). Both browser tools keep an offline-use option on their online page.
+
+## Current settings and controls
+
+Open **Settings** for Analog, Digital, Control, Remote ID, Display, Calibration and Alerts & Sound.
+
+![1.21 simulator Settings hub](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/online-simulator-settings.png)
+
+**Display** includes orientation, Flip 180, wallpaper mode, opacity and startup page, with SD/touch options where supported.
+
+![1.21 simulator Display page](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/online-simulator-display.png)
+
+**Alerts** includes voice, repeat timing, Detailed/Simple callouts, five click packs, screen flash, LED, volume, vibration and sensitivity according to the board. **More** opens additional rows; **Test alerts** previews them. Enable demo audio to hear the actual recorded firmware voice clips, including when offline. Vibration is shown as a status; browser click sounds approximate the packs.
+
+![1.21 watch simulator Alerts page](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/online-simulator-alerts.png)
+
+On touch boards: BOOT press mutes, double press dismisses/reacknowledges, hold ignores. You can also swipe left for Back, hold the screen to mute, double-tap a plot for full view, or tap video for full-screen landscape. On the LCD 1.47 use the BOOT buttons to change page or run its left/right actions; there is no touch access to Settings. The 1.69 profile adds battery/charging controls and PWR sleep/power-off. Restart turns the demo back on.
