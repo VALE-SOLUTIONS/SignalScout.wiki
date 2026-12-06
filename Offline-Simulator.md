@@ -1,6 +1,10 @@
 # Offline Simulator
 
-[Download SignalScout-Offline-Simulator.html](https://github.com/VALE-SOLUTIONS/SignalScout/releases/download/v1.19.0/SignalScout-Offline-Simulator.html) and open the saved file in Chrome or Edge. The simulator uses the SignalScout 1.19.0 screen layout and demo signals. It runs offline and needs no board.
+[Open the online simulator](https://vale-solutions.github.io/SignalScout/simulator/) in Chrome or Edge, or choose its **Download for offline use** button and open the saved HTML. You can also [download the offline simulator directly](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Simulator.html).
+
+Both versions use the same interactive demo, with no board, installation or network connection needed after downloading. The simulator models the **1.19.0 interface**, while the current firmware is **1.21.0**; use the [1.21 gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery) for the current display layout.
+
+![Actual online simulator with the offline-download option](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/online-simulator.png)
 
 ![Actual browser screenshot of the offline simulator with the CYD screen and bench-signal controls](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/offline-simulator.png)
 
@@ -20,3 +24,5 @@ Actual browser screenshot of the 1.19.0 simulator. All signals and measurements 
 - To check the startup setting, choose **Settings → Start page**, then click **Restart simulated CYD**.
 
 The simulator illustrates the controls and detection states. Use a real CYD to measure RF performance, video reception or bootloader behavior. [Scanner guide](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page) · [SignalScout source](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/tools/offline-simulator/SignalScout-Offline-Simulator.html)
+
+The [online installer](https://vale-solutions.github.io/SignalScout/) also offers its matching [offline installer download](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html). Both browser tools keep an offline-use option on their online page.

@@ -19,7 +19,7 @@ The universal **firmware and installer release is v1.21.0**. All four packages w
 - [1.21 Screenshot Gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery)
 - [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants) compares the four C5 setups: [NM-CYD-C5](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/NM-CYD-C5), [Waveshare C5 Touch LCD 1.69](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-Touch-LCD-1.69), [Waveshare C5 LCD 1.47](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-LCD-1.47) and [Headless C5 Mini](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Headless-C5-Mini).
 - [Getting Started](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Getting-Started) covers the supported board, first boot and touch controls.
-- [Offline Simulator](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Offline-Simulator) lets you try the controls with demo signals in a standalone HTML file.
+- [Online and Offline Simulator](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Offline-Simulator) lets you try the demo in your browser or download the same self-contained HTML for offline use.
 - [Installation and Recovery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery) covers both installers, backup, manual download mode, flashing and restoring.
 
 ## Use the scanners
