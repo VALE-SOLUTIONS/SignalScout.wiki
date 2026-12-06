@@ -40,5 +40,17 @@ Flash the images using the offsets in that build's `flash_args`; use the board-s
 
 - The missing microSD slot means no SD wallpapers or CSV export.
 - There is no onboard RGB LED; use the screen flash and speaker for alerts.
-- The 1.19.0 NM-CYD-C5 screenshots elsewhere in this wiki show the released interface, not this board's current layout. No 1.69 board screenshot is substituted here.
+- The screenshots below use this board's own 240 × 280 layout and published configuration; the RF readings are demo fixtures.
 - These notes describe the current source. They do not establish RF accuracy or battery-gauge accuracy on a particular board.
+
+## 1.21 screenshots
+
+Actual 1.21.0 firmware UI rendered from its C drawing code with demo signals; not a live RF measurement. These use this board's own display dimensions.
+
+![Main Menu](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/waveshare-c5-touch169/scout-menu.png)
+
+![Settings hub](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/waveshare-c5-touch169/scout-settings.png)
+
+![Alerts](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/waveshare-c5-touch169/scout-alerts.png)
+
+[Full 1.21 gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery).

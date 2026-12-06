@@ -4,9 +4,9 @@
 - **Manual** holds the current channel. Use the arrows, open the channel picker or enter a frequency. [Channels and Manual Tuning](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Channels-and-Manual-Tuning)
 - **Auto scan** starts a new sweep with every preset eligible. **Continue** skips the previous held frequency and frequencies within 10 MHz for the next ranking.
 
-![Firmware Video Link Scanner during a preset sweep](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-scanning.png)
+![Firmware Video Link Scanner during a preset sweep](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-scanning.png)
 
-Firmware-rendered 1.19.0 screen with simulated signals; this is a UI example, not a live RF measurement.
+Actual 1.21.0 firmware UI rendered from its C drawing code with demo signals; not a live RF measurement.
 
 ## Watch the picture
 
@@ -14,7 +14,7 @@ The analog preview uses grayscale PAL or NTSC samples. After the receiver finds 
 
 Tap the picture to enter fullscreen. The scanner hides its buttons and leaves a transparent frequency, RSSI and LQ readout. Portrait preserves the picture's proportions. Landscape fills the screen. Tap again to return to the scanner.
 
-![Analog video preview in landscape](https://raw.githubusercontent.com/VALE-SOLUTIONS/SignalScout/v1.19.0/docs/img/scout-video-found-landscape.png)
+![Analog video preview in landscape](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-video-found-landscape.png)
 
 ## Read the lock
 
@@ -27,9 +27,9 @@ The status moves through **Recovering** and **Sync lost** as sync remains absent
 
 The scanner also rechecks a held Auto channel when LQ stays low while sync is still present. Scout keeps the last picture visible and compares the held channel with up to three alternatives ranked by signal strength. It switches when another confirmed video signal shows a clear improvement. [Rechecking example](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page#5-when-analog-lq-drops)
 
-![Video Link Scanner showing lost video sync while retaining its last picture](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-sync-lost.png)
+![Video Link Scanner showing lost video sync while retaining its last picture](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-sync-lost.png)
 
-Firmware-rendered 1.19.0 screen with simulated signals; this is a UI example, not a live RF measurement.
+Actual 1.21.0 firmware UI rendered from its C drawing code with demo signals; not a live RF measurement.
 
 ## Digital video activity
 

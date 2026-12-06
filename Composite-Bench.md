@@ -1,8 +1,8 @@
 ## Preview patterns
 
-From the main menu, open **Composite Bench**. It starts with a black NTSC test picture. **Next pattern** cycles black, bars, grid, ramp, split black and white, and a moving box. Choose **Use PAL** or **Use NTSC** to change timing. The CYD shows the same quantized pattern used for the optional wired output in either orientation.
+In 1.21 the main-menu shortcut is **Alerts**. The Composite Bench renderer and USB `BENCH` commands remain available as developer bench tools; the screenshot below renders that tool directly. The bench tool starts with a black NTSC test picture. **Next pattern** cycles black, bars, grid, ramp, split black and white, and a moving box. Choose **Use PAL** or **Use NTSC** to change timing. The CYD shows the same quantized pattern used for the optional wired output in either orientation.
 
-![Composite Bench screen](https://raw.githubusercontent.com/VALE-SOLUTIONS/SignalScout/v1.19.0/docs/img/scout-composite-bench.png)
+![1.21 Composite Bench developer-tool render](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-composite-bench.png)
 
 **Back** stops the output and releases the pattern buffer. Video scanning pauses while Composite Bench is open.
 

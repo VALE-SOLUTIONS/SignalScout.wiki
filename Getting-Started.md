@@ -19,9 +19,9 @@ Screenshot of the actual offline installer before a board is connected.
 3. The board opens the scanning **Main Menu** by default and cycles through video, control links and Remote ID.
 4. Tap **Analog Video** to open Video Link Scanner, or tap **Settings → Display** to select a startup page, orientation or wallpaper. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page)
 
-![Released NM-CYD-C5 main menu with scanner and settings shortcuts](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-menu.png)
+![Released NM-CYD-C5 main menu with scanner and settings shortcuts](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-menu.png)
 
-Firmware-rendered 1.19.0 screen with simulated signals; this is a UI example, not a live RF measurement.
+Actual 1.21.0 firmware UI rendered from its C drawing code with demo signals; not a live RF measurement.
 
 | Screen | What it does |
 | --- | --- |
@@ -31,6 +31,6 @@ Firmware-rendered 1.19.0 screen with simulated signals; this is a UI example, no
 | RemoteID Check | Lists recent broadcasts heard over Wi-Fi or Bluetooth LE. |
 | Signal Log | Shows saved detections and exports them to microSD. |
 | Composite Bench | Previews grayscale patterns and provides an optional wired composite test signal. |
-| Settings | Controls startup page, orientation, touch calibration, wallpaper, the LED test and auto rescan. It also opens [Signal Calibration](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Signal-Calibration). |
+| Settings | Groups Display, per-signal controls, and Alerts & Sound. Its Calibration tile opens [Signal Calibration](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Signal-Calibration). |
 
 For a first analog check, tap **Analog Video**, select **Manual**, open **Channel**, and tune to the preset or frequency of your own test source. Give the preview time to fill after sync is confirmed. [Video Link Scanner](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Video-Link-Scanner)

@@ -4,11 +4,11 @@ Use a known signal on your bench to record how your CYD receives it. Scout saves
 
 ## 1. Open the tools
 
-From the scanning main menu, tap **Settings**, then **Signal Calibration**. Choose **Analog Video**, **Digital Video**, **Control Links** or **Remote ID**.
+From the scanning main menu, tap **Settings**, then **Calibration**. Choose **Analog Video**, **Digital Video**, **Control Links** or **Remote ID**.
 
-![Settings with the Signal Calibration button](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-settings.png)
+![1.21 Settings hub with the Calibration tile](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-settings.png)
 
-![Four tools in the Signal Calibration menu](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-calibration.png)
+![Four tools in the Signal Calibration menu](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-calibration.png)
 
 ## 2. Measure analog video
 
@@ -17,7 +17,7 @@ From the scanning main menu, tap **Settings**, then **Signal Calibration**. Choo
 3. Review the detected channel, PAL or NTSC format, sync quality (LQ) and picture row coverage. Scout requires confirmed sync and at least 80% row coverage before it offers a reference to save.
 4. Tap **Save reference**. Tap **Run again** for a new measurement, or **Back** to return to the tool list.
 
-![Analog calibration review showing frequency, format, LQ and picture row coverage](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-analog-calibration.png)
+![Analog calibration review showing frequency, format, LQ and picture row coverage](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-analog-calibration.png)
 
 ## 3. Measure digital video
 
@@ -38,7 +38,7 @@ From the scanning main menu, tap **Settings**, then **Signal Calibration**. Choo
 2. Tap **Listen** and wait for the expected transport. Scout shows Wi-Fi and Bluetooth observations separately.
 3. Tap **Use results** to review the observed transport and received strength, then tap **Save reference**. If the expected transport never appears, check that the beacon is broadcasting and try listening again.
 
-![Remote ID calibration review with transport readouts and Save reference](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-rid-calibration.png)
+![Remote ID calibration review with transport readouts and Save reference](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-rid-calibration.png)
 
 The sample screenshots use firmware-rendered fixtures. The first three tools measure levels relative to the receiver and local baseline. Use the same antenna, placement and bench setup when comparing runs. **Back** cancels an in-progress measurement and releases the receiver.
 

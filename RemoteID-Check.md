@@ -8,9 +8,9 @@ The screen listens for OpenDroneID messages carried by **Wi-Fi Beacon**, **Wi-Fi
 
 Up to four recent reports show the broadcast ID when available, transport, received signal strength and age. Reports expire after 30 seconds. Broadcast IDs are self-reported. The visible list represents the messages received during the scan windows. Tap **Back** to release the radio for the other modes.
 
-![NM-CYD-C5 RemoteID Check screen with a simulated Bluetooth report](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-all-remote-result.png)
+![NM-CYD-C5 RemoteID Check screen with a simulated Bluetooth report](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-all-remote-result.png)
 
-Firmware-rendered 1.19.0 screen with simulated signals; this is a UI example, not a live RF measurement.
+Actual 1.21.0 firmware UI rendered from its C drawing code with demo signals; not a live RF measurement.
 
 ## Review or save activity
 

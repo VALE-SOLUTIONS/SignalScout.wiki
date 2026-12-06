@@ -2,6 +2,7 @@
 
 **Setup**
 
+- [1.21 Screenshot Gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery)
 - [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants)
   - [NM-CYD-C5](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/NM-CYD-C5)
   - [Waveshare C5 Touch LCD 1.69](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-Touch-LCD-1.69)

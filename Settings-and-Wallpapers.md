@@ -1,39 +1,50 @@
-## Orientation and touch
+## Settings hub
 
-- **Orientation** switches between portrait (240 × 320) and landscape (320 × 240). The selection persists across restarts.
-- **Calibrate touch** recalibrates the current orientation. Scout stores a separate calibration for each one.
-- When prompted, briefly hold the center of each calibration cross, then release. Hold **BOOT** while powering on normally to request calibration. The manual download-mode sequence uses **BOOT** with **RESET**. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery)
+Open **Settings** from the main menu. Firmware **1.21.0** groups controls into **Analog**, **Digital**, **Control**, **Remote ID**, **Display**, **Calibration**, and **Alerts & Sound**.
 
-![Settings screen](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-settings.png)
+![1.21 Settings hub on NM-CYD-C5](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-settings.png)
 
-![Released Settings screen in landscape orientation](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-settings-landscape.png)
+Actual 1.21.0 firmware UI rendered from its C drawing code with demo signals; not a live RF measurement. The [gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery) also shows the Waveshare layouts.
 
-The same 1.19.0 firmware Settings page in landscape. Current source builds have reorganized settings.
+## Display, orientation and touch
 
-## Scanner behavior and LED
+Open **Settings → Display** for **Orientation**, **Flip 180**, **Wallpaper**, **Next wallpaper image**, **Button opacity**, **Start page**, and **Calibrate touch** where supported. Choices save across restarts. The capacitive 1.69 panel does not need resistive-touch calibration.
 
-- **Auto rescan** is on by default and saved across restarts. A fresh sweep starts after five seconds without qualifying video sync on a held analog channel. Turn it off to hold the frequency while a source recovers.
-- The red LED pulses from 1 to 30 Hz during an analog hold with recent sync. The rate follows relative spectral strength. **Test LED** plays 1, 5 and 30 Hz for one second each.
+![1.21 Display settings on NM-CYD-C5](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-display.png)
 
-The current release replaces **Test LED** with **LED On / Off** and **Sound On / Off**, colour the LED by signal type, and add a **Flip** button beside Portrait / Landscape. [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#current-c5-firmware-features)
+![1.21 Display settings in landscape](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-display-landscape.png)
 
-**Start page** cycles through the available screens and saves the visible selection for the next boot. **Main Menu** opens the scanning menu and **Video Scan** opens the dedicated video scanner. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page#4-choose-the-startup-page)
+Briefly hold the center of each calibration cross, then release. The CYD stores calibration for each orientation. Hold **BOOT** while powering on normally to request calibration; BOOT with RESET enters download mode instead. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery).
+
+**Start page** cycles through the available screens and saves the visible selection. **Main Menu** opens the scanning menu; **Video Scan** opens the video scanner. [Walkthrough](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page#4-choose-the-startup-page).
+
+## Scanner behavior and alerts
+
+**Settings → Analog → Auto rescan** controls automatic sweeps after sync loss and channel reconsideration. It is enabled by default and saved across restarts.
+
+![1.21 Analog settings with Auto rescan and calibration](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-analog-settings.png)
+
+Open **Alerts** on the main menu or **Settings → Alerts & Sound** for supported sound, LED, vibration, screen-flash and sensitivity controls. Voice-capable boards also offer repeat timing and callout style. Use **More** for another page of rows when present. **Test alerts** previews the choices.
+
+![1.21 CYD alerts including clicks, LED and vibration](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-alerts.png)
+
+Rows depend on the board: the 1.69 has voice and speaker controls, while the CYD package has speaker clicks and the optional GPIO4 vibration output. [Board comparison](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
 
 ## Signal Calibration
 
-Tap **Signal Calibration** to select and save a bench reference. Analog Video, Digital Video, Control Links and Remote ID have separate workflows. [Step-by-step guide](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Signal-Calibration)
+Choose **Settings → Calibration** for the four tools, or open a signal-type tile and its **Calibrate** row. [Step-by-step guide](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Signal-Calibration).
 
 ## Load your own wallpaper
 
-1. Format or use an existing **FAT32** or **exFAT** microSD card. Copy any files you want to keep before formatting.
-2. Create a folder named `wallpapers` at the card root. Add PNG images or GIFs, each up to **2 MiB** and **640 × 640** pixels.
-3. Insert the card and open Settings > Display. Tap **Next image** to cycle in alphabetical order. The chosen filename and load result appear in Settings.
-4. Choose **Main** for the main menu, **All** for the supported wallpaper backgrounds, or **Off** to hide it. Scout saves the mode and file selection.
+On boards with a supported microSD slot:
 
-The root files `wallpaper.png` and `wallpaper.gif` are fallback choices when there are no eligible images in the folder. PNG takes priority there. The wallpaper uses a centered crop. Use 240 × 320 artwork for portrait or 320 × 240 for landscape to fit that orientation. Animated GIFs loop.
+1. Use a **FAT32** or **exFAT** microSD card. Save any existing files before formatting.
+2. Create `wallpapers` at the card root. Add PNG images or GIFs up to **2 MiB** and **640 × 640** pixels each.
+3. Insert the card and open **Settings → Display → Next wallpaper image** to cycle in alphabetical order.
+4. Choose **Main**, **All**, or **Off** in **Wallpaper**. The mode and file choice are saved.
 
-The 1.21.0 packages contain no embedded personal wallpaper. The USB console
-command `WALLPAPER OFF` disables SD wallpapers and saves the choice. `WALLPAPER?`
-reports the active mode.
+The root files `wallpaper.png` and `wallpaper.gif` are fallback choices when the folder has no eligible images; PNG takes priority. Images use a centered crop and GIFs loop. Use 240 × 320 artwork for CYD portrait or 320 × 240 for landscape.
 
-For an SD mount error, reseat the card and check the filesystem. If the card mounts but an image fails, try a small PNG in `/wallpapers` and select it again. Over the USB console, `WALLPAPER?` reports status and `WALLPAPER RELOAD` retries loading from the main menu or Settings. [Troubleshooting](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Troubleshooting)
+The 1.21.0 packages contain no embedded personal wallpaper. The USB command `WALLPAPER OFF` disables SD wallpapers and saves the choice. `WALLPAPER?` reports the filename, load result and mode; `WALLPAPER RELOAD` retries loading. The 1.69 has no microSD slot. The LCD 1.47 has no touch access to these Settings pages.
+
+[Troubleshooting](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Troubleshooting)

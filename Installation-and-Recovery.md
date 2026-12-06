@@ -52,3 +52,5 @@ Write all three images when installing on stock firmware or migrating from the o
 Use the full backup from **that same board**. Restoring it replaces the contents of flash with the saved image, including the settings stored at backup time. Enter manual download mode first, then follow the command-line guide with the current port and backup filename. Check the write verification before restarting. The microSD contents are managed separately. [Command-line installation and recovery](https://github.com/VALE-SOLUTIONS/SignalScout/blob/v1.21.0/docs/scanner.md#installation-and-recovery)
 
 If a serial port disappears immediately after a reset, reconnect and check the display. Confirm the verification result for each image before declaring the install successful. [Troubleshooting](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Troubleshooting)
+
+[1.21 screenshot gallery for every board and both flashers](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery).

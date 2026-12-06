@@ -10,12 +10,13 @@ SignalScout is a receive-only scanner for **ESP32-C5 boards**. Both browser inst
 
 [See all features](https://github.com/VALE-SOLUTIONS/SignalScout#features)
 
-![Portrait main menu](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-menu.png)
+![Portrait main menu](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-menu.png)
 
-The universal **firmware and installer release is v1.21.0**. All four packages were rebuilt from the latest personal-build feature code without embedded custom wallpaper. Versioned 1.19.0 screenshots remain historical UI examples with simulated signals; use the [current controls guide](https://github.com/VALE-SOLUTIONS/SignalScout#how-to-use-it) for the current layout. [Installer release notes and checksums](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.21.0) · [Historical firmware release](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.19.0)
+The universal **firmware and installer release is v1.21.0**. All four packages were rebuilt from the latest personal-build feature code without embedded custom wallpaper. The screenshots show the actual 1.21.0 C firmware UI with demo signals. See the [1.21 Screenshot Gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery) for each display board, Settings, Display and Alerts. [Installer release notes and checksums](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.21.0) · [Historical firmware release](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.19.0)
 
 ## Set up your board
 
+- [1.21 Screenshot Gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery)
 - [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants) compares the four C5 setups: [NM-CYD-C5](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/NM-CYD-C5), [Waveshare C5 Touch LCD 1.69](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-Touch-LCD-1.69), [Waveshare C5 LCD 1.47](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-LCD-1.47) and [Headless C5 Mini](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Headless-C5-Mini).
 - [Getting Started](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Getting-Started) covers the supported board, first boot and touch controls.
 - [Offline Simulator](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Offline-Simulator) lets you try the controls with demo signals in a standalone HTML file.

@@ -34,8 +34,8 @@ Everything in this wiki works on this board: the scanning [Main Menu](https://gi
 Version 1.21.0 includes:
 
 - The **colour signal LED**: yellow analog, orange digital, green control link, blue Remote ID, flashing faster for stronger signals.
-- **LED On / Off** and **Sound On / Off** in Settings. Sound clicks the speaker with each LED flash.
-- **Portrait / Landscape** plus a **Flip** button for 180° rotation; touch follows.
+- **Settings → Alerts & Sound** for Geiger clicks, sound packs, LED, screen flash, sensitivity and optional vibration.
+- **Settings → Display** for orientation, **Flip 180**, wallpaper, opacity and startup page.
 - A faster analog waterfall on the scan page.
 
 Details: [Board Variants → Current firmware features](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#current-c5-firmware-features).
@@ -45,3 +45,15 @@ Details: [Board Variants → Current firmware features](https://github.com/VALE-
 - Release: use the offline HTML installer. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery)
 - From source: `firmware/sdkconfig.scout` with ESP-IDF 6.0.2. [Build from Source](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Build-from-Source)
 - The board's native USB keeps working while Scout runs, so app-only updates flash without pressing any buttons. Use BOOT + RESET download mode only for recovery.
+
+## 1.21 screenshots
+
+Actual 1.21.0 firmware UI rendered from its C drawing code with demo signals; not a live RF measurement. These use this board's own display dimensions.
+
+![Main Menu](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-menu.png)
+
+![Settings hub](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-settings.png)
+
+![Alerts](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-alerts.png)
+
+[Full 1.21 gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery).

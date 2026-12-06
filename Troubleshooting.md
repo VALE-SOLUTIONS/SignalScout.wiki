@@ -24,9 +24,9 @@
 
 [Video Link Scanner](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Video-Link-Scanner) · [RemoteID Check](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/RemoteID-Check)
 
-![Firmware scanner error-state example](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-error.png)
+![Firmware scanner error-state example](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-error.png)
 
-A firmware-rendered error-state example from 1.19.0. Use the visible error message and the steps above when reporting a problem.
+A firmware-rendered error-state example from 1.21.0. Use the visible error message and the steps above when reporting a problem.
 
 ## microSD and exports
 

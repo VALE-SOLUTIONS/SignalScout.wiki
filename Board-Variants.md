@@ -16,9 +16,9 @@ Exact hardware confirmations remain tied to image hashes. The user requested a
 automatic Testing pending labels. That designation does not claim a new physical
 RF test of each rebuild. Headless remains experimental.
 
-![NM-CYD-C5 main menu rendered by the 1.19.0 firmware with demo signals](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-menu.png)
+![NM-CYD-C5 main menu rendered by the 1.21.0 firmware with demo signals](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-menu.png)
 
-Actual firmware UI render with simulated signals. This is the NM-CYD-C5 interface, not a screenshot of the smaller Waveshare boards. The headless Mini has no display.
+Actual 1.21.0 firmware UI rendered from its C drawing code with demo signals; not a live RF measurement. This image uses the NM-CYD-C5 layout. The [gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery) includes separate 240 × 280 and 172 × 320 Waveshare renders. The headless Mini has no display.
 
 ## Current C5 firmware features
 
@@ -37,8 +37,8 @@ The LED flashes at random intervals like a Geiger counter: around 1 flash per se
 
 ### Sound, LED and screen settings
 
-- **LED On / Off** and **Sound On / Off** in Settings are saved across restarts. Sound adds a click to each LED flash (the RockBase speaker). Boards without a buzzer show **No sound**.
-- **Portrait / Landscape** and a separate **Flip** button rotate the screen in 90° and 180° steps. Touch follows the flip.
+- **Settings → Alerts & Sound** opens the board-specific LED, Geiger clicks, sound pack, voice, screen flash, vibration and sensitivity controls. Only supported rows appear. Choices save across restarts; **Test alerts** previews them.
+- **Settings → Display** contains **Orientation**, **Flip 180**, **Wallpaper**, **Button opacity**, **Start page** and touch calibration where supported.
 
 ### Faster analog waterfall
 

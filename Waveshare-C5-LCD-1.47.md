@@ -9,7 +9,7 @@
 | Display | 1.47" 172 × 320 ST7789 SPI LCD |
 | Touch | None |
 | LED | WS2812 RGB on GPIO8 |
-| Sound | No buzzer (Settings shows **No sound**) |
+| Sound | No buzzer; sound controls are omitted |
 | Storage | TF (microSD) slot |
 | Buttons | **BOOT** (GPIO28) and **RESET** |
 
@@ -69,3 +69,15 @@ While Scout runs, this board's USB port stops accepting writes. To flash:
 2. From `espsoup/build-waveshare`, run `python -m esptool --chip esp32c5 -p <port> --before no-reset --after watchdog-reset write-flash @flash_args`.
 
 [Build guide](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/build.md#waveshare-esp32-c5-lcd-147-stable-personal-build-baseline)
+
+## 1.21 screenshots
+
+Actual 1.21.0 firmware UI rendered from its C drawing code with demo signals; not a live RF measurement. These use this board's own display dimensions.
+
+![Narrow Main Menu](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/waveshare-c5-lcd147/scout-menu.png)
+
+![Video scanner](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/waveshare-c5-lcd147/scout-video-found.png)
+
+![Signal Log](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/waveshare-c5-lcd147/scout-signal-log.png)
+
+[Full 1.21 gallery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Screen-Gallery).

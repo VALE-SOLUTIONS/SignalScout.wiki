@@ -6,11 +6,11 @@
 4. Tap **Tune** to apply the selection. **Back** returns to the scanner with the previous frequency.
 5. When already on a custom frequency, the arrows find the closest preset above or below it. **Auto scan** starts a fresh automatic sweep.
 
-![Band and channel picker](https://raw.githubusercontent.com/VALE-SOLUTIONS/SignalScout/v1.19.0/docs/img/scout-tune-channel.png)
+![Band and channel picker](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-tune-channel.png)
 
-![Actual 1.19.0 manual frequency entry screen](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-tune-frequency.png)
+![Actual 1.21.0 manual frequency entry screen](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.21.0/nm-cyd-c5/scout-tune-frequency.png)
 
-Firmware-rendered 1.19.0 screen with simulated signals; this is a UI example, not a live RF measurement.
+Actual 1.21.0 firmware UI rendered from its C drawing code with demo signals; not a live RF measurement.
 
 ## Preset frequencies in MHz
 
