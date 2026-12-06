@@ -8,16 +8,16 @@ Tap an entry to see the signal type, frequency and band where available, last me
 
 The active log survives restarts and holds 32 entries. When it fills, existing entries can still update. Save or clear the log to make room for new entries. New entries and observed losses are saved promptly. Repeat sightings are checkpointed periodically and when opening the log. An abrupt power loss can leave an older last-seen time.
 
+![Signal Details screen showing an analog entry frequency, strength, first seen, last seen and last loss](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-signal-details.png)
+
+Firmware-rendered 1.19.0 screen with simulated signals; this is a UI example, not a live RF measurement.
+
 ## Save to microSD
 
 1. Insert a writable card.
 2. Open **Signal Log** and choose **Save to SD**.
 3. Find the numbered file at the root of the card, for example `SC000001.CSV`. Later exports use an available number.
 4. After Scout writes and verifies the archive, it clears the active log. If the export fails, your entries remain available for retry.
-
-![Signal Log export saves a numbered CSV at the card root and clears active entries only after verification](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/sd-card-files.svg)
-
-The archive is written and verified before the active log is cleared. Wallpaper files are managed separately.
 
 | CSV fields | What they describe |
 | --- | --- |

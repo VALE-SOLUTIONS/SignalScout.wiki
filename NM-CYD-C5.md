@@ -38,7 +38,7 @@ Builds from `main` (not yet released) add:
 - **Portrait / Landscape** plus a **Flip** button for 180° rotation; touch follows.
 - A faster analog waterfall on the scan page.
 
-Details: [Board Variants → New on main](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#new-on-main-for-all-boards).
+Details: [Board Variants → New on main](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#new-on-main-for-c5-boards).
 
 ## Install and build
 

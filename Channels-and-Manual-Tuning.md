@@ -8,6 +8,10 @@
 
 ![Band and channel picker](https://raw.githubusercontent.com/VALE-SOLUTIONS/SignalScout/v1.19.0/docs/img/scout-tune-channel.png)
 
+![Actual 1.19.0 manual frequency entry screen](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-tune-frequency.png)
+
+Firmware-rendered 1.19.0 screen with simulated signals; this is a UI example, not a live RF measurement.
+
 ## Preset frequencies in MHz
 
 | Band | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |

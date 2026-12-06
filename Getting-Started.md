@@ -8,9 +8,9 @@
 
 Get the latest offline HTML, open it from disk and choose **Connect board**. Save the verified backup if you may want to restore the factory image. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery)
 
-![Six setup steps: check board, open installer, connect USB, back up, install and verify, reset and calibrate](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/first-boot.svg)
+![Offline installer ready to connect, showing the NM-CYD-C5 target and C5-only board links](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/offline-installer.png)
 
-Setup overview for the released NM-CYD-C5. Follow the installation guide for the full procedure.
+Screenshot of the actual offline installer before a board is connected.
 
 ## First boot
 
@@ -19,9 +19,9 @@ Setup overview for the released NM-CYD-C5. Follow the installation guide for the
 3. The board opens the scanning **Main Menu** by default and cycles through video, control links and Remote ID.
 4. Tap **Analog Video** to open Video Link Scanner, or tap **Settings** to select a startup page, orientation or wallpaper. [Screenshot walkthrough](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Scan-All-and-Start-Page)
 
-![Main Menu result cards and their destination scanner screens, plus tool shortcuts](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/screen-map.svg)
+![Released NM-CYD-C5 main menu with scanner and settings shortcuts](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-menu.png)
 
-Use the menu to move between scanners and tools. Other boards may use buttons or gestures.
+Firmware-rendered 1.19.0 screen with simulated signals; this is a UI example, not a live RF measurement.
 
 | Screen | What it does |
 | --- | --- |

@@ -4,8 +4,8 @@
 
 - [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants)
   - [NM-CYD-C5](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/NM-CYD-C5)
+  - [Waveshare C5 Touch LCD 1.69](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-Touch-LCD-1.69)
   - [Waveshare C5 LCD 1.47](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-C5-LCD-1.47)
-  - [Waveshare S3 AMOLED 2.06](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Waveshare-S3-AMOLED-2.06)
   - [Headless C5 Mini](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Headless-C5-Mini)
 - [Getting Started](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Getting-Started)
 - [Offline Simulator](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Offline-Simulator)

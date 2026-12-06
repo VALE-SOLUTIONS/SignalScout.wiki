@@ -1,9 +1,9 @@
-Planned work for SignalScout. Nothing here is implemented yet. Boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
+Remaining work for the C5 family. See [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants) for installation and hardware limits.
 
-| To do | Boards | Notes |
+| To do | C5 variants | Notes |
 | --- | --- | --- |
-| Sleep / low-energy mode | All | Dim or blank the screen and pause scanning after a period without input; wake on touch, BOOT or the encoder. Most useful on the battery boards (S3 1.69, AMOLED 2.06 watch). |
-| Power the C5 from inside the watch case | AMOLED 2.06 + XIAO ESP32-C5, C5 Mini | The wired link works, but a XIAO fed from the watch's VCC3V3 pad did not start, with or without the watch battery. Measure that pad, or fit the C5 its own small LiPo. |
-| Brightness control | All | A Settings control, saved across restarts. PWM backlight on the NM-CYD-C5 (GPIO25), the C5 LCD 1.47 (GPIO10) and the S3 1.69; panel brightness command on the AMOLED 2.06. |
-| Volume control | NM-CYD-C5, S3 1.69, AMOLED 2.06 | A Settings control for clicks and, on the 2.06, voice warnings (ES8311 codec volume). Not applicable to the C5 LCD 1.47, which has no buzzer. |
-| Model comparison table | Wiki | A full feature-by-feature table of every variant: bands, video preview, waterfall, touch, LED, sound, voice, SD, battery, composite out, flip, install method and status. The [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants) summary table is the starting point. |
+| Low-energy sleep | Screened C5 boards | Evaluate reduced-power scanning and wake behavior. The Touch LCD 1.69 already has PWR screen blanking and a long-press power-off action. |
+| Brightness control | NM-CYD-C5, Waveshare C5 LCD 1.47, Waveshare C5 Touch LCD 1.69 | Add and validate a saved backlight-brightness control for each board. |
+| Per-board screenshots and hardware validation | Experimental C5 variants | Capture the actual board layouts and record RF, audio, controls and battery checks. The headless Mini needs LED/buzzer evidence instead of screen captures. |
+
+Current source already includes volume choices and voice/sound settings on supported boards; see the [current settings guide](https://github.com/VALE-SOLUTIONS/SignalScout#settings).

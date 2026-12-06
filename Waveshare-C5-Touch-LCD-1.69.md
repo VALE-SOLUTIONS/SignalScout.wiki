@@ -1,0 +1,42 @@
+**Experimental, on `main`.** SignalScout runs directly on the **Waveshare ESP32-C5-Touch-LCD-1.69**. It uses one ESP32-C5 for the UI and both RF bands. [Compare C5 variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
+
+## Hardware
+
+| Part | Detail |
+| --- | --- |
+| Chip | ESP32-C5HR8; 2.4 and 5.8 GHz reception |
+| Memory | 16 MB flash, 8 MB PSRAM |
+| Display | 1.69" 240 × 280 ST7789V2 IPS |
+| Touch | CST816S capacitive touch |
+| Audio | ES8311 codec and speaker; voice, tones and Geiger sound packs |
+| Battery | 3.7 V LiPo through the MX1.25 socket; BQ27220 fuel gauge |
+| Keys | BOOT and PWR |
+| RGB LED / microSD | Neither is present on this board |
+
+## Controls and alerts
+
+- Tap a result to open its scanner. Swipe left to go back; drag to scroll lists. Double-tap a plot for its full-screen view and tap the video for fullscreen video.
+- **BOOT:** one press mutes or unmutes, two presses dismiss or reacknowledge, and a hold ignores the current alert.
+- **PWR:** press to blank the screen; hold for 3 seconds to power off. Alerts still sound with the screen blank.
+- Open **Alerts** or **Settings → Alerts & Sound** for voice, repeat timing, sound packs, screen flash, sensitivity and volume. Use **Test alerts** to preview the choices.
+- The menu shows the LiPo percentage when a battery is present. Low-battery warnings start at 15%, critical at 5%, unless charging.
+
+## Build and install
+
+There is no board-specific release installer yet. **Do not use the NM-CYD-C5 installer for this board**, even though both have 16 MB flash and 8 MB PSRAM.
+
+Use the toolchain in [Build from Source](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Build-from-Source), then run from the repository root:
+
+```powershell
+$defaults = 'sdkconfig.defaults;sdkconfig.defaults.esp32c5;sdkconfig.defaults.cyd-c5;sdkconfig.defaults.waveshare-c5-touch169'
+idf.py -C espsoup -B build-ws169 -DIDF_TARGET=esp32c5 "-DSDKCONFIG=build-ws169/sdkconfig" "-DSDKCONFIG_DEFAULTS=$defaults" -DSCOUT_VIDEO_PROBE=OFF build
+```
+
+Flash the images using the offsets in that build's `flash_args`; use the board-specific build, not a different board's prebuilt image. [Build instructions](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/build.md#waveshare-esp32-c5-touch-lcd-169-experimental).
+
+## Limits
+
+- The missing microSD slot means no SD wallpapers or CSV export.
+- There is no onboard RGB LED; use the screen flash and speaker for alerts.
+- The 1.19.0 NM-CYD-C5 screenshots elsewhere in this wiki show the released interface, not this board's current layout. No 1.69 board screenshot is substituted here.
+- These notes describe the current source. They do not establish RF accuracy or battery-gauge accuracy on a particular board.

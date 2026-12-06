@@ -5,6 +5,10 @@ Open **Control Link Scanner** from the main menu. It shows a live 2400–2490 MH
 | **ELRS LoRa** | Repeated matching LoRa timing across multiple hop frequencies. Coverage is limited to 812.5 kHz LoRa modes with spreading factors 5 through 8. |
 | **DJI OcuSync** | Repeated timing matches near an estimated frequency. The waveform can come from either end of the link. |
 
+![Actual offline simulator screen with a demo Likely ELRS result and 2.4 GHz waterfall](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/simulator-control-links.png)
+
+Screenshot of the offline simulator with its Control Links demo source enabled. It illustrates the controls and readings; it is not a hardware capture.
+
 ## Read the cards
 
 - **Prob** estimates whether the timing match will repeat across sweeps. Treat it as evidence of repeatability.

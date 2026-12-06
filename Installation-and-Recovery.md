@@ -8,9 +8,13 @@
 6. Choose **Install SignalScout**. Leave the board connected through write and verification.
 7. Press **RESET** after the page reports success. Complete touch calibration if prompted. The board opens Video Link Scanner in Auto.
 
-![NM-CYD-C5 installation workflow with backup before flashing and verification before reset](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/guides/first-boot.svg)
+![Online installer showing the NM-CYD-C5 firmware target and C5-only variants](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/online-installer.png)
 
-The normal installation sequence. The recovery steps below enter the bootloader manually.
+Actual online-installer page after downloading and checking its firmware. No board is connected in this screenshot.
+
+![Offline installer showing its bundled firmware and the manual connection option](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/offline-installer.png)
+
+Actual offline-installer page. Both installers use the NM-CYD-C5 image.
 
 ## Enter download mode manually
 

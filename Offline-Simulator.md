@@ -2,6 +2,10 @@
 
 [Download SignalScout-Offline-Simulator.html](https://github.com/VALE-SOLUTIONS/SignalScout/releases/download/v1.19.0/SignalScout-Offline-Simulator.html) and open the saved file in Chrome or Edge. The simulator uses the SignalScout 1.19.0 screen layout and demo signals. It runs offline and needs no board.
 
+![Actual browser screenshot of the offline simulator with the CYD screen and bench-signal controls](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/offline-simulator.png)
+
+Actual browser screenshot of the 1.19.0 simulator. All signals and measurements on this page are demo data.
+
 ## Try a video scan
 
 1. On the simulated CYD, tap **Analog Video** and wait for R4 to lock. Tap the graph to switch between the sweep and waterfall. Tap the picture to enter and exit fullscreen.
