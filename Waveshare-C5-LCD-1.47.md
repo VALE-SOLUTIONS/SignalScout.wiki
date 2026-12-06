@@ -56,17 +56,19 @@ The onboard RGB LED shows the signal type: yellow analog, orange digital, green 
 
 ## Build and flash
 
+Current `main` keeps editable source in `firmware-src/`; v1.21.0 and earlier tags retain `espsoup/`. Use the build guide from the checkout you are building.
+
 From the repository root, with ESP-IDF 6.0.2 and Rust 1.100.0:
 
 ```powershell
 $defaults = 'sdkconfig.defaults;sdkconfig.defaults.esp32c5;sdkconfig.defaults.cyd-c5;sdkconfig.defaults.waveshare-c5-lcd147'
-idf.py -C espsoup -B build-waveshare -DIDF_TARGET=esp32c5 "-DSDKCONFIG=build-waveshare/sdkconfig" "-DSDKCONFIG_DEFAULTS=$defaults" -DSCOUT_VIDEO_PROBE=OFF build
+idf.py -C firmware-src -B build-waveshare -DIDF_TARGET=esp32c5 "-DSDKCONFIG=build-waveshare/sdkconfig" "-DSDKCONFIG_DEFAULTS=$defaults" -DSCOUT_VIDEO_PROBE=OFF build
 ```
 
 While Scout runs, this board's USB port stops accepting writes. To flash:
 
 1. Hold **BOOT**, tap **RESET**, release **BOOT**. The screen goes blank in download mode.
-2. From `espsoup/build-waveshare`, run `python -m esptool --chip esp32c5 -p <port> --before no-reset --after watchdog-reset write-flash @flash_args`.
+2. From `firmware-src/build-waveshare`, run `python -m esptool --chip esp32c5 -p <port> --before no-reset --after watchdog-reset write-flash @flash_args`.
 
 [Build guide](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/build.md#waveshare-esp32-c5-lcd-147-stable-personal-build-baseline)
 

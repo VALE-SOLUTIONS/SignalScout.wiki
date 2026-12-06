@@ -51,8 +51,11 @@ The [online installer](https://vale-solutions.github.io/SignalScout/) and [offli
 
 To compile your own firmware:
 
+Current `main` keeps editable source in `firmware-src/`; v1.21.0 and earlier tags retain `espsoup/`. Use the build guide from the checkout you are building.
+
+
 ```powershell
-.\idf.ps1 <repo>\espsoup -B build-headless -DIDF_TARGET=esp32c5 -DSCOUT_DUAL=ON -DSDKCONFIG=build-headless/sdkconfig "-DSDKCONFIG_DEFAULTS=sdkconfig.defaults;sdkconfig.defaults.esp32c5;sdkconfig.defaults.scout-c5;sdkconfig.defaults.scout-headless" build
+.\idf.ps1 <repo>\firmware-src -B build-headless -DIDF_TARGET=esp32c5 -DSCOUT_DUAL=ON -DSDKCONFIG=build-headless/sdkconfig "-DSDKCONFIG_DEFAULTS=sdkconfig.defaults;sdkconfig.defaults.esp32c5;sdkconfig.defaults.scout-c5;sdkconfig.defaults.scout-headless" build
 ```
 
 For the four external LEDs, also set `CONFIG_SCOUT_HEADLESS_WS2812=y`.

@@ -27,11 +27,14 @@ Open the [online installer](https://vale-solutions.github.io/SignalScout/) or [d
 
 To compile your own firmware:
 
+Current `main` keeps editable source in `firmware-src/`; v1.21.0 and earlier tags retain `espsoup/`. Use the build guide from the checkout you are building.
+
+
 Use the toolchain in [Build from Source](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Build-from-Source), then run from the repository root:
 
 ```powershell
 $defaults = 'sdkconfig.defaults;sdkconfig.defaults.esp32c5;sdkconfig.defaults.cyd-c5;sdkconfig.defaults.waveshare-c5-touch169'
-idf.py -C espsoup -B build-ws169 -DIDF_TARGET=esp32c5 "-DSDKCONFIG=build-ws169/sdkconfig" "-DSDKCONFIG_DEFAULTS=$defaults" -DSCOUT_VIDEO_PROBE=OFF build
+idf.py -C firmware-src -B build-ws169 -DIDF_TARGET=esp32c5 "-DSDKCONFIG=build-ws169/sdkconfig" "-DSDKCONFIG_DEFAULTS=$defaults" -DSCOUT_VIDEO_PROBE=OFF build
 ```
 
 Flash the images using the offsets in that build's `flash_args`; use the board-specific build, not a different board's prebuilt image. [Build instructions](https://github.com/VALE-SOLUTIONS/SignalScout/blob/main/docs/build.md#waveshare-esp32-c5-touch-lcd-169-stable-personal-build-baseline).
