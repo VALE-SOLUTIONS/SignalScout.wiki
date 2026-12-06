@@ -1,4 +1,4 @@
-The **RockBase NM-CYD-C5** is the reference board for SignalScout and the only one with a release and offline installer (1.19.0). The rest of this wiki describes it unless a page says otherwise. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
+The **RockBase NM-CYD-C5** is the reference board for SignalScout and the only one with released firmware (1.19.0). Both universal browser installers now offer all four C5 board selections; the other packages remain experimental. The rest of this wiki describes it unless a page says otherwise. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
 
 ## Hardware
 
@@ -6,7 +6,7 @@ The **RockBase NM-CYD-C5** is the reference board for SignalScout and the only o
 | --- | --- |
 | Module | ESP32-C5-WROOM-1-N16R8, dual-band 2.4 / 5 GHz radio |
 | Memory | 16 MB flash, 8 MB PSRAM |
-| Display | 2.8" 240 × 320 ST7789 IPS SPI LCD, portrait or landscape |
+| Display | 2.8" 240 Ã— 320 ST7789 IPS SPI LCD, portrait or landscape |
 | Touch | XPT2046 resistive, calibrated per orientation |
 | LED | WS2812 RGB on GPIO27 |
 | Sound | Speaker on GPIO26 |
@@ -35,10 +35,10 @@ Builds from `main` (not yet released) add:
 
 - The **colour signal LED**: yellow analog, orange digital, green control link, blue Remote ID, flashing faster for stronger signals.
 - **LED On / Off** and **Sound On / Off** in Settings. Sound clicks the speaker with each LED flash.
-- **Portrait / Landscape** plus a **Flip** button for 180° rotation; touch follows.
+- **Portrait / Landscape** plus a **Flip** button for 180Â° rotation; touch follows.
 - A faster analog waterfall on the scan page.
 
-Details: [Board Variants → New on main](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#new-on-main-for-c5-boards).
+Details: [Board Variants â†’ New on main](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants#new-on-main-for-c5-boards).
 
 ## Install and build
 

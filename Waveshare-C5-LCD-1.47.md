@@ -1,4 +1,4 @@
-**Experimental.** SignalScout runs on the Waveshare ESP32-C5-LCD-1.47 from the `main` branch. There is no release or offline installer for it yet. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
+**Experimental.** SignalScout runs on the Waveshare ESP32-C5-LCD-1.47 from the `main` branch. Its experimental board-specific package is included in the [online installer](https://vale-solutions.github.io/SignalScout/) and [offline download](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html); choose **Waveshare ESP32-C5-LCD-1.47** before connecting. Other boards: [Board Variants](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Board-Variants).
 
 ## Hardware
 

@@ -23,7 +23,9 @@
 
 ## Build and install
 
-There is no board-specific release installer yet. **Do not use the NM-CYD-C5 installer for this board**, even though both have 16 MB flash and 8 MB PSRAM.
+Open the [online installer](https://vale-solutions.github.io/SignalScout/) or [download the offline installer](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html), then choose **Waveshare ESP32-C5-Touch-LCD-1.69** in **Board model**. Its own experimental firmware is included. Both flashers verify the 16 MB flash size; choosing the exact board is still necessary because the NM-CYD-C5 uses different display hardware.
+
+To compile your own firmware:
 
 Use the toolchain in [Build from Source](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Build-from-Source), then run from the repository root:
 

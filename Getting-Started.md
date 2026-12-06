@@ -6,9 +6,9 @@
 - An optional FAT32 or exFAT microSD card for wallpapers and Signal Log exports.
 - An optional powered analog FPV source on a known channel for checking reception on the bench.
 
-Get the latest offline HTML, open it from disk and choose **Connect board**. Save the verified backup if you may want to restore the factory image. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery)
+Get the latest offline HTML, open it from disk, select **RockBase NM-CYD-C5** for this walkthrough, and choose **Connect board**. The other board selections load their own packages; follow their board guides. Save the verified backup if you may want to restore the factory image. [Installation and Recovery](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Installation-and-Recovery)
 
-![Offline installer ready to connect, showing the NM-CYD-C5 target and C5-only board links](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/offline-installer.png)
+![Offline installer ready to connect, showing the NM-CYD-C5 target and the board selector](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/offline-installer.png)
 
 Screenshot of the actual offline installer before a board is connected.
 

@@ -1,20 +1,20 @@
 ## Install from the browser
 
-1. Confirm the board label says **RockBase NM-CYD-C5**. This release expects 16 MB flash and 8 MB PSRAM.
-2. Choose an installer in desktop Chrome or Edge: open the [online installer](https://vale-solutions.github.io/SignalScout/) to load the firmware over the internet, or [download the offline installer](https://github.com/VALE-SOLUTIONS/SignalScout/releases/latest/download/SignalScout-Offline-Flasher.html) and open the saved file. The online installer verifies the hosted firmware before enabling installation; the offline file bundles firmware and flashing tools.
-3. Close serial monitors and other flashers. Connect the native ESP32 USB-C port with a data cable.
-4. Click **Connect board** and select the native USB serial device. The page attempts to enter the bootloader and checks the ESP32-C5, flash size and security state.
-5. Choose **Save 16 MB backup** to keep a verified copy of the current flash. Store it privately. The backup can contain settings and other private data. The microSD card and eFuses are outside the flash backup.
+1. Check the exact C5 model printed on your board. Both installers offer NM-CYD-C5, Waveshare C5 Touch LCD 1.69, Waveshare C5 LCD 1.47 and Headless C5 Mini. The latter three packages are experimental.
+2. Choose an installer in desktop Chrome or Edge: open the [online installer](https://vale-solutions.github.io/SignalScout/) to load the firmware over the internet, or [download the offline installer](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html) and open the saved file. The online installer verifies the hosted firmware before enabling installation; the offline file bundles firmware and flashing tools.
+3. Choose your exact **Board model** in the installer. Close serial monitors and other flashers, then connect USB with a data cable. The selected package is checked before connection is enabled.
+4. Follow the connection instructions for the selected board. For LCD 1.47 and Headless C5 Mini, hold BOOT, tap RESET and release BOOT before connecting. Click **Connect board** and select its serial port. The installer checks ESP32-C5, the selected 4 or 16 MB flash size, and security state. Board selection stays locked while connected.
+5. Choose **Save 4 MB backup** or **Save 16 MB backup**, as shown for your board, to keep a verified copy of the current flash. Store it privately. The backup can contain settings and other private data. The microSD card and eFuses are outside the flash backup.
 6. Choose **Install SignalScout**. Leave the board connected through write and verification.
-7. Press **RESET** after the page reports success. Complete touch calibration if prompted. The board opens Video Link Scanner in Auto.
+7. Press **RESET** after the page reports success. Complete touch calibration if prompted. The selected board starts its own firmware; screens and controls depend on the board.
 
-![Online installer showing the NM-CYD-C5 firmware target and C5-only variants](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/online-installer.png)
+![Online installer showing the NM-CYD-C5 firmware target and the four-board selector](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/online-installer.png)
 
 Actual online-installer page after downloading and checking its firmware. No board is connected in this screenshot.
 
 ![Offline installer showing its bundled firmware and the manual connection option](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/offline-installer.png)
 
-Actual offline-installer page. Both installers use the NM-CYD-C5 image.
+Actual offline-installer page with NM-CYD-C5 selected. Use the same selector for the other three C5 packages; all are embedded in the downloaded HTML.
 
 ## Enter download mode manually
 
@@ -24,6 +24,8 @@ Actual offline-installer page. Both installers use the NM-CYD-C5 image.
 4. If the native port still fails to appear, disconnect all power, reconnect the native USB cable and repeat the sequence.
 
 ## Flash layout and updates
+
+The following offsets apply to the three display-board packages. The headless Mini also writes **OTA initialization at `0xF000`** and uses its own two-slot partition table. Both installers choose the complete layout automatically; for manual flashing, use the selected packageâ€™s `flasher_args.json`.
 
 | Image | Address |
 | --- | --- |

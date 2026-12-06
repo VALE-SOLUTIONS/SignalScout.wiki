@@ -47,6 +47,10 @@ With four external WS2812 LEDs, signals show as a green-to-red bar (one more LED
 
 ## Build and flash
 
+The [online installer](https://vale-solutions.github.io/SignalScout/) and [offline download](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html) include this experimental firmware. Select **NiceMCU ESP32-C5 Mini (headless)** and enter BOOT + RESET download mode before connecting. The package uses the onboard LED; build from source for optional external WS2812 LEDs.
+
+To compile your own firmware:
+
 ```powershell
 .\idf.ps1 <repo>\espsoup -B build-headless -DIDF_TARGET=esp32c5 -DSCOUT_DUAL=ON -DSDKCONFIG=build-headless/sdkconfig "-DSDKCONFIG_DEFAULTS=sdkconfig.defaults;sdkconfig.defaults.esp32c5;sdkconfig.defaults.scout-c5;sdkconfig.defaults.scout-headless" build
 ```
