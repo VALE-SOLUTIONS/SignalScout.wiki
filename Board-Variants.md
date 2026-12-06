@@ -11,6 +11,11 @@ SignalScout targets **ESP32-C5 boards only**. There are four C5 variants. The **
 
 ## Released NM-CYD-C5 interface
 
+Hardware confirmation is tied to every image hash in the board's package.
+An altered or unrecorded display-board package is shown as **Testing pending**;
+passing browser tests alone does not mark it Tested. The headless Mini remains
+experimental until its hardware testing is confirmed.
+
 ![NM-CYD-C5 main menu rendered by the 1.19.0 firmware with demo signals](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-menu.png)
 
 Actual firmware UI render with simulated signals. This is the NM-CYD-C5 interface, not a screenshot of the smaller Waveshare boards. The headless Mini has no display.

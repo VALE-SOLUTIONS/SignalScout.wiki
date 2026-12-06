@@ -1,10 +1,16 @@
 ## Install from the browser
 
-The current universal installer is **v1.20.0**. Its version is separate from the
-firmware version shown for each board. The [release page](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.20.0)
+The current universal installer is **v1.20.1**. Its version is separate from the
+firmware version shown for each board. The [release page](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.20.1)
 provides the offline HTML, board manifest and download checksums. The online
 installer is built from that published tag. The older v1.19.0 download is the
 original CYD-only installer.
+
+The release workflow runs the four-board browser suite and checks deployment
+permission before publishing. After deployment, it verifies the live downloads
+and every firmware image against the checked release. A Tested label applies to
+the exact recorded firmware package; changing any image makes that package
+Testing pending until hardware confirmation is recorded.
 
 1. Check the exact C5 model printed on your board. Both installers offer NM-CYD-C5, Waveshare C5 Touch LCD 1.69, Waveshare C5 LCD 1.47 and Headless C5 Mini. Both Waveshare display builds are tested; the headless Mini remains experimental pending testing.
 2. Choose an installer in desktop Chrome or Edge: open the [online installer](https://vale-solutions.github.io/SignalScout/) to load the firmware over the internet, or [download the offline installer](https://vale-solutions.github.io/SignalScout/SignalScout-Offline-Flasher.html) and open the saved file. The online installer verifies the hosted firmware before enabling installation; the offline file bundles firmware and flashing tools.

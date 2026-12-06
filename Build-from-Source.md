@@ -1,7 +1,7 @@
 ## Use the release source
 
-The universal installer is versioned separately as **v1.20.0**. Its tagged
-[builder source](https://github.com/VALE-SOLUTIONS/SignalScout/tree/v1.20.0/tools/offline-flasher)
+The universal installer is versioned separately as **v1.20.1**. Its tagged
+[builder source](https://github.com/VALE-SOLUTIONS/SignalScout/tree/v1.20.1/tools/offline-flasher)
 packages the existing working firmware without changing its version or bytes.
 The firmware build instructions below describe the historical 1.19.0 CYD release.
 

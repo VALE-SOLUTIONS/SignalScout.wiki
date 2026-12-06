@@ -6,7 +6,7 @@ SignalScout is a receive-only scanner for **ESP32-C5 boards**. Both browser inst
 
 ![Portrait main menu](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/1.19.0/scout-menu.png)
 
-The universal **installer release is v1.20.0**. Each board retains its actual firmware version; the screenshots here show the 1.19.0 firmware UI with simulated signals. [Installer release notes and checksums](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.20.0) · [Historical firmware release](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.19.0)
+The universal **installer release is v1.20.1**. Each board retains its actual firmware version; the screenshots here show the 1.19.0 firmware UI with simulated signals. [Installer release notes and checksums](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.20.1) · [Historical firmware release](https://github.com/VALE-SOLUTIONS/SignalScout/releases/tag/v1.19.0)
 
 ## Set up your board
 
