@@ -1,5 +1,10 @@
 ## Use the release source
 
+The universal installer is versioned separately as **v1.20.0**. Its tagged
+[builder source](https://github.com/VALE-SOLUTIONS/SignalScout/tree/v1.20.0/tools/offline-flasher)
+packages the existing working firmware without changing its version or bytes.
+The firmware build instructions below describe the historical 1.19.0 CYD release.
+
 Start with the **v1.19.0** tag for the firmware currently documented in this wiki. The application source is under `espsoup/`. The shipped RockBase configuration is `firmware/sdkconfig.scout`.
 
 | Input | Release version |
