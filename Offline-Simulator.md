@@ -42,3 +42,7 @@ Open **Settings** for Analog, Digital, Control, Remote ID, Display, Calibration 
 ![1.21 watch simulator Alerts page](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/online-simulator-alerts.png)
 
 On touch boards: BOOT press mutes, double press dismisses/reacknowledges, hold ignores. You can also swipe left for Back, hold the screen to mute, double-tap a plot for full view, or tap video for full-screen landscape. On the LCD 1.47 use the BOOT buttons to change page or run its left/right actions; there is no touch access to Settings. The 1.69 profile adds battery/charging controls and PWR sleep/power-off. Restart turns the demo back on.
+
+## Hear demo audio
+
+Click **Enable demo audio** or **Test audio** to hear a preview. The CYD plays clicks; the watch plays its recorded voice test. For ongoing CYD clicks, use **Enable Geiger clicks** beside the audio controls or turn them on in Alerts. The audio status shows whether sound is enabled, which alert sounds are on, and whether live alerts are muted. The LCD 1.47 has no speaker or buzzer, so its audio controls are disabled.
