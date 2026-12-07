@@ -41,8 +41,35 @@ Open **Settings** for Analog, Digital, Control, Remote ID, Display, Calibration 
 
 ![1.21 watch simulator Alerts page](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/online-simulator-alerts.png)
 
-On touch boards: BOOT press mutes, double press dismisses/reacknowledges, hold ignores. You can also swipe left for Back, hold the screen to mute, double-tap a plot for full view, or tap video for full-screen landscape. On the LCD 1.47 use the BOOT buttons to change page or run its left/right actions; there is no touch access to Settings. The 1.69 profile adds battery/charging controls and PWR sleep/power-off. Restart turns the demo back on.
+On touch boards: BOOT press mutes, double press dismisses/reacknowledges, hold ignores. You can also swipe left for Back, hold the screen to mute, double-tap a plot for full view, or tap video for full-screen landscape. On the LCD 1.47 use the BOOT button to change page or run its left/right actions; there is no touch access to Settings. The 1.69 profile adds battery/charging controls and PWR sleep/power-off. Press PWR again to restart after power-off, or use RST.
 
 ## Hear demo audio
 
 Click **Enable demo audio** or **Test audio** to hear a preview. The CYD plays clicks; the watch plays its recorded voice test. For ongoing CYD clicks, use **Enable Geiger clicks** beside the audio controls or turn them on in Alerts. The audio status shows whether sound is enabled, which alert sounds are on, and whether live alerts are muted. The LCD 1.47 has no speaker or buzzer, so its audio controls are disabled.
+
+
+## Physical buttons and the control guide
+
+Use the **BOOT**, **RST**, and (on the watch) **PWR** buttons on the board frame.
+These are timed buttons: press with a mouse or finger, or focus one and use
+**Space / Enter**. The guide below the device stays visible as you scroll and
+updates for the selected board and current screen.
+
+- **Touch boards:** tap BOOT to mute/unmute; press twice within **0.4 s** to
+  dismiss for five minutes or reacknowledge; hold **0.8 s** to ignore the last alert.
+- **LCD 1.47:** tap BOOT for the next page; hold **0.7 to 2 s**, then release for
+  the left action; hold **2 s** for the right action. The guide names these actions
+  for the current page. There is no touchscreen.
+- **Watch PWR:** tap for display sleep/wake. Hold **3 s** to power off; release
+  during the countdown to cancel. **Press PWR while off to start again.**
+- **RST:** restart the simulated device while keeping saved settings.
+
+On touch boards, swipe up/down to change pages, swipe left for Back (or open the
+detected signal from Main), and hold still on the display for **1.5 s** to
+mute/unmute. In Signal Log, vertical drags scroll entries. A touch marker and
+highlight show where you pressed; a swipe or hold does not also tap that control.
+
+Board frames illustrate the devices and display proportions; they are not
+mechanical drawings. Browser timing and demo signals remain illustrative.
+
+![Watch simulator with timed hardware buttons and its persistent control guide](https://raw.githubusercontent.com/wiki/VALE-SOLUTIONS/SignalScout/images/screenshots/simulator-watch-controls.png)
