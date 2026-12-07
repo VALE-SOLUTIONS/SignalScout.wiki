@@ -28,6 +28,7 @@
 - [Signal Calibration](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Signal-Calibration)
 - [Settings and Wallpapers](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Settings-and-Wallpapers)
 - [Composite Bench](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Composite-Bench)
+- [Optional Occupied-Frequency Output](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Occupied-Frequency-Output)
 - [Build from Source](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Build-from-Source)
 - [Validation and Limitations](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Validation-and-Limitations)
 - [Roadmap](https://github.com/VALE-SOLUTIONS/SignalScout/wiki/Roadmap)
